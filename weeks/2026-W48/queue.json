@@ -494,10 +494,14 @@
    ],
    "caption": "Padel economy: how big is the business? 💶\n\nHow much money goes into padel every year – courts, gear, bookings? Guess, then swipe.\n\nSend it to the friend who says padel is just a trend.\n\nPhoto: P-squared Padel / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelbusiness #padelworld",
    "rev": "dde5e73375",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18102891866430366",
+    "permalink": "https://www.instagram.com/p/DgUMTQEkwr6/",
+    "at": "2026-11-29T07:31:46+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
