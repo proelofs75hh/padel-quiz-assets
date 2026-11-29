@@ -1,4 +1,4 @@
-"""Render a Fair or Fault quiz reel (1080 x 1920, silent H.264 MP4) plus a cover PNG.
+"""Render a Fair or Fault quiz reel (1080 x 1920, H.264 MP4 with sound) plus a cover PNG.
 
 Usage:  python3 engine/reel.py <reel.json> <out.mp4>
 
@@ -18,10 +18,12 @@ Format-specific:
   guess_number       number (float), marker (the claim's value), decimals (int, default 0),
                      unit (text under the number), marker_label (default "the claim")
 
-Shared timeline: intro "Fair or Fault / Your Daily Padel Quiz" (2.5 s) -> statement word by word (0.32 s per word) -> 0.7 s gap -> "Fair or fault?" ->
-1.6 s reading pause -> question moves up, the middle part fades in ->
-middle part (ball path / 3-2-1 ball timer / counting number) -> verdict, reason,
-comment prompt -> 0.4 s fade to the empty opening frame (seamless loop).
+Shared timeline (since 29.11.2026, hook first, ~9-12 s):
+statement visible from frame 0 (no brand intro) -> "Fair or fault?" after a reading
+time of 0.6 s + 0.12 s per word -> 1.0 s pause -> question moves up, middle part
+(ball path / 3-2-1 ball timer / counting number / table) -> verdict, reason and the
+brand signature at the end -> 0.4 s fade back to the opening frame (seamless loop).
+Sound: engine/sound.py (self-made, licence-free beat + effects, aligned to the timeline).
 Key text stays clear of Instagram's overlays (top 250 px, bottom 420 px).
 """
 import asyncio, html, json, pathlib, re, subprocess, sys, tempfile
@@ -31,6 +33,7 @@ from playwright.async_api import async_playwright
 ENGINE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ENGINE))
 import diagrams  # noqa: E402
+import sound  # noqa: E402
 
 FONTS = ENGINE / "fonts"
 FPS = 30
@@ -42,12 +45,13 @@ THEMES = {
     "dark": dict(bg=C["court"], bg2=C["night"], fg=C["paper"], acc=C["ball"], muted=C["glass"],
                  line="rgba(244,241,232,.3)", fair_word=C["ball"], fault_word=C["paper"], intro_f=C["ball"]),
 }
-T = THEMES["dark"]  # brand colours; only the intro is white (see #introbg)
-INTRO, WORD, CALL_LEN, FADE, ASK_GAP = 2.5, 0.32, 3.4, 0.4, 0.7
+T = THEMES["dark"]  # brand colours (court blue -> night); the grid cover is white
+INTRO = 0.0  # brand intro removed 29.11.2026 (claim must show in the first second)
+READ0, READ_WORD, READ_PAUSE, CALL_LEN, FADE = 0.6, 0.12, 1.0, 3.2, 0.4
 COVER_BADGE = True  # play badge on the white cover
-TRANS = 0.5  # extra pause question -> proof and proof -> answer
-MID_LEN = {"refs_view": 2.6, "three_second_call": 3.2, "guess_number": 3.0, "spec_sheet": 3.4, "compare": 3.6}
-CHECK_STEP = 1.3  # checklist: seconds between rows
+TRANS = 0.3  # extra pause question -> proof and proof -> answer
+MID_LEN = {"refs_view": 2.6, "three_second_call": 3.2, "guess_number": 2.6, "spec_sheet": 3.0, "compare": 3.0}
+CHECK_STEP = 0.9  # checklist/compare: seconds between rows
 
 
 def mid_len(spec):
@@ -68,9 +72,9 @@ def words(t):
 
 def timeline(spec):
     nw = len(spec["claim"].split())
-    # "Fair or fault?" starts ASK_GAP after the last word is fully visible
-    t_ask = INTRO + 0.3 + (nw - 1) * WORD + 0.25 + ASK_GAP
-    t_read = t_ask + 0.35 + 1.6
+    # claim is visible from frame 0; "Fair or fault?" after the reading time
+    t_ask = READ0 + nw * READ_WORD
+    t_read = t_ask + 0.35 + READ_PAUSE
     t_mid = t_read + 0.4 + TRANS
     t_call = t_mid + mid_len(spec) + TRANS
     return dict(T_ASK=t_ask, T_READ=t_read, T_MID=t_mid, T_CALL=t_call,
@@ -308,18 +312,14 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Instrument Sans';c
 .pill{{display:inline-flex;align-items:center;gap:20px;border-radius:999px;padding:18px 40px;font-size:52px;background:{vcol};color:{pill_fg}}}
 #verdict{{font-size:300px;line-height:.88;margin-top:40px;color:{T['fair_word'] if fair else T['fault_word']}}}
 #why{{font-size:76px;line-height:1.1;font-weight:700;margin-top:60px;opacity:0}}
-#cta{{font-size:44px;margin-top:70px;color:{T['acc']};opacity:0}}
+#sig{{margin-top:70px;border-top:3px solid {T['line']};padding-top:36px;opacity:0}}
+#sig .n{{font-size:72px;line-height:1}}
+#sig .n .f{{color:{C['ball']}}}
+#sig .s{{font-size:40px;margin-top:14px;color:{C['ball']}}}
 .hl{{color:{T['acc']}}}
-#intro{{position:absolute;left:0;right:0;top:700px;text-align:center}}
-#intro .t{{font-size:170px;line-height:.9}}
-#intro{{color:{C['night']}}}
-#intro .t .f{{color:{C['court']}}}
-#introbg{{position:absolute;inset:0;background:{C['paper']}}}
-#intro .s{{font-size:44px;margin-top:40px;letter-spacing:.06em}}
 {mid_css}
 </style></head><body>
 <div id="bg"></div><div id="night"></div>
-<div id="introbg"></div><div id="intro"><div class="t disp"><span class="f">Fair</span> or<br>Fault</div><div class="s mono">Your Daily Padel Quiz</div></div>
 <div id="top" class="mono"><span class="chip">Padel {fmt(spec['label'])}</span><span>@fairorfault</span></div>
 <div id="q"><h1 id="claim" class="disp">{words(spec['claim'])}</h1><p id="ask" class="disp">Fair or fault?</p></div>
 {mid_html}
@@ -327,7 +327,7 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:'Instrument Sans';c
 <div id="call"><span class="pill mono">{'✓' if fair else '✕'} {fmt(spec['pill'])}</span>
   <h1 id="verdict" class="disp">{'FAIR.' if fair else 'FAULT.'}</h1>
   <p id="why">{fmt(spec['line'])}{call_rows(spec)}</p>
-  <p id="cta" class="mono">Got it right? Comment ✓</p></div>
+<div id="sig"><div class="n disp"><span class="f">Fair</span> or Fault</div><div class="s mono">Follow for your Daily Padel Quiz</div></div></div>
 <script>
 {consts}
 const $=id=>document.getElementById(id);
@@ -335,7 +335,7 @@ const PAPER='{C['paper']}',NIGHT='{C['night']}',COURT='{C['court']}',BALL='{C['b
 // Cover for the Instagram grid: white tile, dark text, so reels stand out from the blue carousels.
 function coverMode(badge){{
   setT(T_READ-0.05);
-  $('bg').style.background=PAPER; $('intro').style.opacity=0;
+  $('bg').style.background=PAPER; $('sig').style.opacity=0;
   document.body.style.color=NIGHT;
   $('top').style.color=NIGHT; $('claim').style.color=NIGHT; $('ask').style.color=COURT;
   // keep everything inside the 4:5 grid crop (y 285-1635)
@@ -352,10 +352,7 @@ const ease=(k)=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
 const WS=[...document.querySelectorAll('.w')];
 {mid_js}
 function setT(t){{
-  const it=clamp(t/0.4)*(1-clamp((t-{INTRO}+0.45)/0.4));
-  $('introbg').style.opacity=Math.max(1-clamp((t-{INTRO}+0.45)/0.4), clamp((t-(T_END-{FADE}))/0.3)); $('intro').style.opacity=it; $('intro').style.transform=`scale(${{lerp(0.94,1,clamp(t/0.8))}})`;
-  $('top').style.opacity=clamp((t-{INTRO}+0.1)/0.3);
-  WS.forEach((w,i)=>w.style.opacity=clamp((t-{INTRO}-0.3-i*{WORD})/0.25));
+  WS.forEach(w=>w.style.opacity=1);  // hook: the claim is there from the first frame
   $('ask').style.opacity=clamp((t-T_ASK)/0.35);
   const g=ease(clamp((t-T_READ)/0.4));
   $('q').style.transform=`scale(${{lerp(1,0.62,g)}})`;
@@ -365,9 +362,11 @@ function setT(t){{
   $('night').style.opacity=c; $('call').style.opacity=c;
   $('call').style.transform=`scale(${{lerp(1.08,1,c)}})`;
   $('q').style.opacity=1-c; $('mid').style.opacity=Math.min(g,1-c);
-  $('why').style.opacity=clamp((t-T_CALL-0.6)/0.3); $('cta').style.opacity=clamp((t-T_CALL-1.0)/0.3);
+  $('why').style.opacity=clamp((t-T_CALL-0.6)/0.3); $('sig').style.opacity=clamp((t-T_CALL-1.0)/0.3);
   const o=clamp((t-(T_END-{FADE}))/0.3);
-  if(o>0){{ $('call').style.opacity=1-o; $('night').style.opacity=1-o; }}
+  if(o>0){{ // back to the opening frame (claim on blue) for a seamless loop
+    $('call').style.opacity=1-o; $('night').style.opacity=1-o; $('sig').style.opacity=1-o;
+    $('q').style.opacity=o; $('q').style.transform='scale(1)'; $('ask').style.opacity=0; }}
 }}
 </script></body></html>"""
 
@@ -402,8 +401,11 @@ async def render(spec, out):
             await pg.evaluate(f"coverMode({'true' if COVER_BADGE else 'false'})")  # white grid cover, full question
             await pg.screenshot(path=str(out.with_suffix(".cover.png")))
             await b.close()
+        wav = tmp / "sound.wav"
+        sound.render(spec, tl, wav)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.png"),
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest",
                         "-movflags", "+faststart", str(out)], check=True)
     return tl
 
