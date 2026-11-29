@@ -545,9 +545,13 @@
    "cover": "weeks/2026-W48/reels/2026-11-29-reel.cover.jpg",
    "caption": "Padel tie-break rule: when do you switch sides? 🔄\n\nWatch and make your call – then send it to the partner who walks the wrong way at 3–3.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "272bbd59d9",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
+   "published": {
+    "media_id": "18124385491945478",
+    "permalink": "https://www.instagram.com/reel/DgViBd6hBm0/",
+    "at": "2026-11-29T20:01:16+01:00"
+   },
    "error": ""
   }
  ]
