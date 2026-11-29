@@ -20,7 +20,7 @@
    ],
    "caption": "Padel net rule: the net cord during a rally. 🥅\n\nYour shot clips the net and drops over. Do you play on – or replay it like a serve?\n\nSend this to the partner who always shouts 'let!' in the middle of a rally.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "e5f661a0ed",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -29,11 +29,11 @@
    "id": "2026-11-30-pm",
    "kind": "carousel",
    "slot": "2026-11-30T17:30:00",
-   "series": "pros",
-   "pillar": "pros",
+   "series": "settle",
+   "pillar": "rules",
    "difficulty": "medium",
-   "claim": "He reaches for a drop shot and his shirt brushes the net. The rally goes on.",
-   "question": "Can a pro touch the net with his shirt?",
+   "claim": "You stretch for a drop shot and your shirt brushes the net. The rally goes on.",
+   "question": "Can your shirt touch the net during a rally?",
    "verdict": "FAULT",
    "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.a: point lost if 'Either of the players, their rackets or anything worn or carried touches the net, net posts, the tension cable' while the ball is in play",
    "images": [
@@ -41,10 +41,10 @@
     "weeks/2026-W49/2026-11-30-pm-2.jpg",
     "weeks/2026-W49/2026-11-30-pm-3.jpg"
    ],
-   "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nThe pro stretches for a drop shot – and his shirt just brushes the net. Play on?\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
-   "rev": "ef76ac321a",
+   "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nYou stretch for a drop shot – and your shirt just brushes the net. Play on? Same rule for every player, from club level to the pros.\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
+   "rev": "755e7d0851",
    "status": "pending",
-   "note": "",
+   "note": "Warum nur Pro? Gilt docj für alle",
    "published": null,
    "error": ""
   },
@@ -62,7 +62,7 @@
    "cover": "weeks/2026-W49/reels/2026-11-30-reel.cover.jpg",
    "caption": "Padel court lights: how high do they hang? 💡\n\nWatch and make your call – then send it to the friend whose lobs always hit the lights.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelgear #padelquiz",
    "rev": "d96107ae51",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -85,7 +85,7 @@
    ],
    "caption": "Padel court walls: is glass a must? 🧱\n\nPadel walls must be made of glass. Fair or fault?\n\nSend it to the friend who still plays on an old concrete court.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelrules #padelquiz",
    "rev": "acac5b3ab0",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -109,7 +109,7 @@
    ],
    "caption": "Padel rule: the spare ball on the court. 🎾🎾\n\nYour shot lands right on a spare ball they left lying around. Replay – or keep playing?\n\nSend this to the pair who never pick up their balls between points.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "ae3cf1040e",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -128,7 +128,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-01-reel.cover.jpg",
    "caption": "Padel club business: where does the money come from? 💶\n\nGuess the number before it stops – then send it to the friend who wants to open a padel club.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelbusiness #padelclub",
    "rev": "558d696e6d",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -151,7 +151,7 @@
    ],
    "caption": "Padel indoor rule: the lob that kisses the roof. 🏠\n\nYour lob touches the ceiling, then drops on their side. Play on?\n\nSend it to the friend whose lobs always scrape the hall roof.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "16cdeb643a",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -174,7 +174,7 @@
    ],
    "caption": "Gancho in padel: the hidden overhead. 🪝\n\nIts main goal is to win the point with pure power. Fair or fault?\n\nSend it to the partner who only knows the bandeja.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padeltips #padelquiz #padellife",
    "rev": "f831cd202f",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -193,7 +193,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-02-reel.cover.jpg",
    "caption": "Padel time rule: how long between points? ⏱️\n\nWatch and make your call – then send it to the partner who ties his shoes after every point.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "5217cf0ae8",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -216,7 +216,7 @@
    ],
    "caption": "Padel ball rules: what's really inside? 🎾\n\nA padel ball has air pressure inside. Fair or fault?\n\nSend it to the friend who plays with the same can of balls for months.\n\nPhoto: Oskar Hagberg / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelgear #padelball #padelquiz",
    "rev": "efbaa0002a",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -240,7 +240,7 @@
    ],
    "caption": "Padel serve rule: wrong side, right result? 🔀\n\nYou serve from the wrong side and win the point. Then someone notices. Does it count?\n\nSend this to the partner who never knows which side to serve from.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
    "rev": "d49f5bcab4",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -259,7 +259,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-03-reel.cover.jpg",
    "caption": "Padel court size: does it have to be exactly 20 m? 📏\n\nWatch and make your call – then send it to the friend who swears his club's court is too short.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelgear #padelquiz",
    "rev": "04f8ef266e",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -283,7 +283,7 @@
    ],
    "caption": "Women in padel: how many players are female? 🙋‍♀️\n\nWhat share of the world's padel players are women? Guess first, then swipe.\n\nSend it to the friend who thinks padel is a guys' thing.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelworld #womenspadel",
    "rev": "c82d4d0f9b",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -306,7 +306,7 @@
    ],
    "caption": "Padel court colours: which floors are allowed? 🎨\n\nA padel court floor can be black. Fair or fault?\n\nSend it to the friend who wants a club with an all-black court.\n\nPhoto: Vincenzo Morelli / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelrules #padelquiz",
    "rev": "a995d76955",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -325,7 +325,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-04-reel.cover.jpg",
    "caption": "Padel serve rule: straight or diagonal? ↗️\n\nWatch and make your call – then send it to the beginner in your group.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
    "rev": "c481624b44",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -349,7 +349,7 @@
    ],
    "caption": "Padel pro move: the volley outside the court. 🏃\n\nThe smash bounces and flies out the door. The court has space outside, so the pro sprints out and hits it in the air. Still in play?\n\nSend it to the partner who never runs out for a ball.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "da2a5100d4",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -373,7 +373,7 @@
    ],
    "caption": "Padel rule: the corner shot. 📐\n\nYour shot lands exactly in the corner of floor and back glass. Good bounce – or glass first?\n\nSend this to the friend who argues every corner ball.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "53376fa1db",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -392,7 +392,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-05-reel.cover.jpg",
    "caption": "Padel licences: how fast is federated padel growing? 📈\n\nGuess the number before it stops – then send it to the friend who still hasn't joined a club team.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelworld #padellife",
    "rev": "17990982a0",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -416,7 +416,7 @@
    ],
    "caption": "Padel serve rule: the net cord on your second serve. 🥅\n\nYour second serve clips the net and lands in. Do you get a fresh start with two serves?\n\nSend this to the partner who always wants a second chance.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
    "rev": "66beb220a1",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -440,7 +440,7 @@
    ],
    "caption": "Padel jobs: how many people work in padel? 💼\n\nCoaches, club staff, court builders – how many jobs does padel create worldwide? Guess, then swipe.\n\nSend it to the friend who wants to turn padel into a job.\n\nPhoto: Sergio Contreras / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelbusiness #padelworld",
    "rev": "fbe50dfb2a",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -459,7 +459,7 @@
    "cover": "weeks/2026-W49/reels/2026-12-06-reel.cover.jpg",
    "caption": "Padel time rule: how long is the break after a set? ⏸️\n\nWatch and make your call – then send it to the partner who needs a snack after every set.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "90fc7e5085",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""

@@ -62,16 +62,16 @@
   {
    "id": "2026-11-30-pm",
    "slot": "2026-11-30T17:30:00",
-   "pillar": "pros",
-   "series": "pros",
-   "topic_key": "pros.shirt-touches-net",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.shirt-touches-net",
    "difficulty": "medium",
    "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.a: point lost if 'Either of the players, their rackets or anything worn or carried touches the net, net posts, the tension cable' while the ball is in play",
    "slides": [
     {
      "type": "q",
-     "q": "Can a pro touch the net with his shirt?",
-     "claim": "He reaches for a drop shot and his shirt brushes the net. The rally goes on.",
+     "q": "Can your shirt touch the net during a rally?",
+     "claim": "You stretch for a drop shot and your shirt brushes the net. The rally goes on.",
      "cover": "scene",
      "scene": {
       "view": "side",
@@ -95,17 +95,17 @@
     },
     {
      "type": "claim",
-     "context": "He reaches for a drop shot. His shirt brushes the net.",
+     "context": "You stretch for a drop shot. Your shirt brushes the net.",
      "text": "The rally goes on."
     },
     {
      "type": "verdict",
      "verdict": "FAULT",
-     "line": "Shirt on the net:\n**point lost**.",
+     "line": "Your shirt counts too:\n**point lost**.",
      "source": "FIP rules · Rule 13"
     }
    ],
-   "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nThe pro stretches for a drop shot – and his shirt just brushes the net. Play on?\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.",
+   "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nYou stretch for a drop shot – and your shirt just brushes the net. Play on? Same rule for every player, from club level to the pros.\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.",
    "hashtags": [
     "padel",
     "padelrules",
