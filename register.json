@@ -1436,6 +1436,195 @@
    "claim": "In a tie-break, you switch sides every 6 points.",
    "verdict": "FAIR",
    "format": "reel"
+  },
+  {
+   "id": "2026-11-30-am",
+   "date": "2026-11-30",
+   "pillar": "rules",
+   "topic_key": "rule.rally-net-cord-lands-in",
+   "claim": "During the rally your shot clips the net, then drops on their side. The rally goes on.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-11-30-pm",
+   "date": "2026-11-30",
+   "pillar": "pros",
+   "topic_key": "pros.shirt-touches-net",
+   "claim": "He reaches for a drop shot and his shirt brushes the net. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-01-am",
+   "date": "2026-12-01",
+   "pillar": "gear",
+   "topic_key": "gear.wall-material",
+   "claim": "Padel walls must be made of glass.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-01-pm",
+   "date": "2026-12-01",
+   "pillar": "rules",
+   "topic_key": "rule.ball-hits-loose-ball",
+   "claim": "Your shot lands on a spare ball lying on their side. The rally goes on.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-02-am",
+   "date": "2026-12-02",
+   "pillar": "rules",
+   "topic_key": "rule.lob-hits-ceiling-direct",
+   "claim": "Your lob hits the ceiling before it bounces on their side. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-02-pm",
+   "date": "2026-12-02",
+   "pillar": "lingo",
+   "topic_key": "lingo.gancho",
+   "claim": "Its main goal is to win the point with pure power.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-03-am",
+   "date": "2026-12-03",
+   "pillar": "gear",
+   "topic_key": "gear.ball-pressure",
+   "claim": "A padel ball has air pressure inside.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-03-pm",
+   "date": "2026-12-03",
+   "pillar": "rules",
+   "topic_key": "rule.serve-from-wrong-side",
+   "claim": "You serve from the wrong side and win the point. The point counts.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-04-am",
+   "date": "2026-12-04",
+   "pillar": "market",
+   "topic_key": "market.women-share",
+   "claim": "Almost half of all padel players are women.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-04-pm",
+   "date": "2026-12-04",
+   "pillar": "gear",
+   "topic_key": "gear.floor-colour",
+   "claim": "A padel court floor can be black.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-05-am",
+   "date": "2026-12-05",
+   "pillar": "pros",
+   "topic_key": "pros.outside-volley-before-bounce",
+   "claim": "The smash bounces and flies out the door. He runs out and hits it before it lands. The rally goes on.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-05-pm",
+   "date": "2026-12-05",
+   "pillar": "rules",
+   "topic_key": "rule.ball-lands-in-corner",
+   "claim": "Your shot lands exactly where their back glass meets the floor. The rally goes on.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-06-am",
+   "date": "2026-12-06",
+   "pillar": "rules",
+   "topic_key": "rule.let-on-second-serve",
+   "claim": "Your second serve clips the net and lands in the box. You get two new serves.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-06-pm",
+   "date": "2026-12-06",
+   "pillar": "market",
+   "topic_key": "market.jobs",
+   "claim": "Padel supports more than 235,000 jobs worldwide.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-11-30-reel",
+   "date": "2026-11-30",
+   "pillar": "gear",
+   "topic_key": "gear.light-min-height",
+   "claim": "Court lights must hang at least 6 m high.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-01-reel",
+   "date": "2026-12-01",
+   "pillar": "market",
+   "topic_key": "market.booking-revenue-share",
+   "claim": "Court bookings bring in less than half of club sales.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-02-reel",
+   "date": "2026-12-02",
+   "pillar": "rules",
+   "topic_key": "rule.time-between-points",
+   "claim": "You get 30 seconds between points.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-03-reel",
+   "date": "2026-12-03",
+   "pillar": "gear",
+   "topic_key": "gear.court-size-tolerance",
+   "claim": "A 19.9 m long padel court is allowed.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-04-reel",
+   "date": "2026-12-04",
+   "pillar": "rules",
+   "topic_key": "rule.serve-wrong-box",
+   "claim": "Your serve lands in the box straight ahead. It's a good serve.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-05-reel",
+   "date": "2026-12-05",
+   "pillar": "market",
+   "topic_key": "market.registered-players-growth",
+   "claim": "Federation players grew by less than 10% in one year.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-06-reel",
+   "date": "2026-12-06",
+   "pillar": "rules",
+   "topic_key": "rule.set-break-length",
+   "claim": "You get 2 minutes of rest after each set.",
+   "verdict": "FAIR",
+   "format": "reel"
   }
  ]
 }
