@@ -1,0 +1,756 @@
+{
+ "week": "2026-W49",
+ "note": "Built by the Sunday run 29 Nov 2026 – 3 posts a day (14 carousels + 7 reels)",
+ "timezone": "Europe/Berlin",
+ "posts": [
+  {
+   "id": "2026-11-30-am",
+   "slot": "2026-11-30T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.rally-net-cord-lands-in",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 14.1.e: correct return if 'The ball touches to the net or net posts, and then lands in the opponent's court.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a rally shot touch the net and still count?",
+     "claim": "During the rally your shot clips the net, then drops on their side. The rally goes on."
+    },
+    {
+     "type": "scene",
+     "text": "During the rally your shot clips the net, then drops on their side.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 200,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M280 470 Q 380 380, 452 568 Q 500 520, 560 700"
+      ],
+      "ball": [
+       560,
+       676
+      ],
+      "alt": "Side view: a rally shot touches the top of the net and falls onto the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Net, then their side:\n**good shot** – play on.",
+     "source": "FIP rules · Rule 14"
+    }
+   ],
+   "caption": "Padel net rule: the net cord during a rally. 🥅\n\nYour shot clips the net and drops over. Do you play on – or replay it like a serve?\n\nSend this to the partner who always shouts 'let!' in the middle of a rally.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-11-30-pm",
+   "slot": "2026-11-30T17:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.shirt-touches-net",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.a: point lost if 'Either of the players, their rackets or anything worn or carried touches the net, net posts, the tension cable' while the ball is in play",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro touch the net with his shirt?",
+     "claim": "He reaches for a drop shot and his shirt brushes the net. The rally goes on.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 560,
+      "figures": [
+       {
+        "x": 440,
+        "y": 528,
+        "pose": "reach"
+       }
+      ],
+      "path": [
+       "M860 380 Q 700 260, 590 600"
+      ],
+      "ball": [
+       590,
+       600
+      ],
+      "alt": "Side view: a player stretches forward to the net for a short ball, his body very close to the net"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "He reaches for a drop shot. His shirt brushes the net.",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Shirt on the net:\n**point lost**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nThe pro stretches for a drop shot – and his shirt just brushes the net. Play on?\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-01-am",
+   "slot": "2026-12-01T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.wall-material",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – walls: 'The walls may be made of any transparent or opaque material (glass, brick, etc.) but always with the correct consistency and which ensures a uniform bounce of the ball.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What can padel walls be made of?",
+     "claim": "Padel walls must be made of glass.",
+     "cover": "photo",
+     "photo": "QhjhEnQxC60",
+     "photo_focus": [
+      0.3,
+      0.45
+     ],
+     "photo_zoom": 1.5,
+     "photo_place": "right"
+    },
+    {
+     "type": "claim",
+     "text": "Padel walls must be made of glass."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Glass **or brick** –\nboth are allowed.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court walls: is glass a must? 🧱\n\nPadel walls must be made of glass. Fair or fault?\n\nSend it to the friend who still plays on an old concrete court.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelrules",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-01-pm",
+   "slot": "2026-12-01T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.ball-hits-loose-ball",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 14.1.f: correct return if the ball in play hits an unrelated object lying on the opponent's ground (e.g. another ball)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your shot hits a spare ball on their side?",
+     "claim": "Your shot lands on a spare ball lying on their side. The rally goes on.",
+     "cover": "versus"
+    },
+    {
+     "type": "scene",
+     "text": "Your shot hits a spare ball lying on their side.",
+     "scene": {
+      "view": "side",
+      "net": 400,
+      "figures": [
+       {
+        "x": 180,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M260 470 Q 450 200, 640 676"
+      ],
+      "ball": [
+       640,
+       676
+      ],
+      "marks": [
+       [
+        640,
+        620
+       ]
+      ],
+      "alt": "Side view: a shot flies over the net and lands on a ball that lies on the ground on the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "A ball on their floor is\n**their problem** – play on.",
+     "source": "FIP rules · Rule 14"
+    }
+   ],
+   "caption": "Padel rule: the spare ball on the court. 🎾🎾\n\nYour shot lands right on a spare ball they left lying around. Replay – or keep playing?\n\nSend this to the pair who never pick up their balls between points.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-02-am",
+   "slot": "2026-12-02T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.lob-hits-ceiling-direct",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.g: point lost if the ball, without bouncing first, hits the walls of the opponents' court, the metallic fence or any element outside the court; Rule 14.1.d lists ceiling and lights as such elements (only after the bounce is it a good return)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can your lob touch the ceiling?",
+     "claim": "Your lob hits the ceiling before it bounces on their side. The rally goes on.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "ceiling": 60,
+      "figures": [
+       {
+        "x": 160,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M240 470 L 470 64 L 700 676"
+      ],
+      "ball": [
+       700,
+       676
+      ],
+      "alt": "Side view of an indoor court: a lob hits the roof first and then falls onto the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Your lob hits the ceiling, then lands on their side.",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Ceiling before the bounce:\n**point lost**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel indoor rule: the lob that kisses the roof. 🏠\n\nYour lob touches the ceiling, then drops on their side. Play on?\n\nSend it to the friend whose lobs always scrape the hall roof.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-02-pm",
+   "slot": "2026-12-02T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.gancho",
+   "difficulty": "medium",
+   "fact_source": "The Padel School – The Gancho ('allows you to counter your opponents if they stick the net after playing a high ball', 'allows you to hide the shot', aim to 'hit the glass or play it to the fence' so it dies at the back); LTA ClubSpark (Ely Padel Club) – Master the Gancho ('lets you disguise your intentions and turn defence into attack', 'an aggressive counterattack tool', aim for back glass/fence)",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Gancho",
+     "say": "[GAN-cho] · “hook”",
+     "q": "What is the main goal of a gancho?",
+     "claim": "Its main goal is to win the point with pure power.",
+     "scene": {
+      "view": "side",
+      "net": 700,
+      "figures": [
+       {
+        "x": 360,
+        "y": 528,
+        "pose": "smash"
+       }
+      ],
+      "path": [
+       "M880 300 Q 600 40, 400 210"
+      ],
+      "ball": [
+       400,
+       210
+      ],
+      "alt": "Side view: a player near the middle of the court meets a lob above his head"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to win the point with pure power."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal:\n**counter-attack**.",
+     "source": "The Padel School · LTA ClubSpark",
+     "desc": "An overhead hit early and flat, often on lobs over your left shoulder."
+    }
+   ],
+   "caption": "Gancho in padel: the hidden overhead. 🪝\n\nIts main goal is to win the point with pure power. Fair or fault?\n\nSend it to the partner who only knows the bandeja.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padelquiz",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-03-am",
+   "slot": "2026-12-03T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.ball-pressure",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Ball, clause 3: 'The ball must have an internal pressure of between 4.6 Kg and 5.2 Kg per 2.54 square cm.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What is inside a padel ball?",
+     "claim": "A padel ball has air pressure inside.",
+     "cover": "photo",
+     "photo": "0mANKAqH87U",
+     "photo_focus": [
+      0.4,
+      0.82
+     ],
+     "photo_zoom": 2.0,
+     "photo_place": "left"
+    },
+    {
+     "type": "claim",
+     "text": "A padel ball has air pressure inside."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "**Pressurised** –\nwithin FIP limits.",
+     "source": "FIP rules · Ball"
+    }
+   ],
+   "caption": "Padel ball rules: what's really inside? 🎾\n\nA padel ball has air pressure inside. Fair or fault?\n\nSend it to the friend who plays with the same can of balls for months.\n\nPhoto: Oskar Hagberg / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelball",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-03-pm",
+   "slot": "2026-12-03T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.serve-from-wrong-side",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 6.7: serve from the wrong side – it is corrected as soon as it is discovered, all points played remain valid (a first-serve fault before the discovery counts)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if you serve from the wrong side?",
+     "claim": "You serve from the wrong side and win the point. The point counts."
+    },
+    {
+     "type": "scene",
+     "text": "You serve from the wrong side and win the point.",
+     "scene": {
+      "view": "top",
+      "marks": [
+       [
+        350,
+        690
+       ]
+      ],
+      "path": [
+       [
+        350,
+        690
+       ],
+       [
+        560,
+        230
+       ]
+      ],
+      "ball": [
+       560,
+       230
+      ],
+      "alt": "Court from above: the server stands on the wrong half and serves diagonally across"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The point counts."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "The point **stays yours**.\nFix the side from now on.",
+     "source": "FIP rules · Rule 6"
+    }
+   ],
+   "caption": "Padel serve rule: wrong side, right result? 🔀\n\nYou serve from the wrong side and win the point. Then someone notices. Does it count?\n\nSend this to the partner who never knows which side to serve from.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelserve",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-04-am",
+   "slot": "2026-12-04T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.women-share",
+   "difficulty": "easy",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via thepadelpaper.com): 'Participation split of 53% men, 47% women'. Gegencheck Global Padel Report 2026 (Playtomic/PwC): keine Geschlechterquote veröffentlicht – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What share of padel players are women?",
+     "claim": "Almost half of all padel players are women.",
+     "cover": "digits",
+     "digits": "??%"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "37%",
+      "42%",
+      "47%"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "47%",
+     "text": "of padel players are women.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "That's almost",
+     "big": "1 in 2",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Women in padel: how many players are female? 🙋‍♀️\n\nWhat share of the world's padel players are women? Guess first, then swipe.\n\nSend it to the friend who thinks padel is a guys' thing.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "womenspadel"
+   ]
+  },
+  {
+   "id": "2026-12-04-pm",
+   "slot": "2026-12-04T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.floor-colour",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – surface: 'Permitted and preferred colours are green, blue or terracotta' – one colour only, clearly different from the wall colour",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Which colours can a padel floor have?",
+     "claim": "A padel court floor can be black.",
+     "cover": "photo",
+     "photo": "Cj35lHL4atY",
+     "photo_focus": [
+      0.55,
+      0.45
+     ],
+     "photo_zoom": 1.3,
+     "photo_place": "right"
+    },
+    {
+     "type": "claim",
+     "text": "A padel court floor can be black."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Allowed: **green**,\n**blue** or **terracotta**.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court colours: which floors are allowed? 🎨\n\nA padel court floor can be black. Fair or fault?\n\nSend it to the friend who wants a club with an all-black court.\n\nPhoto: Vincenzo Morelli / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelrules",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-05-am",
+   "slot": "2026-12-05T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.outside-volley-before-bounce",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.e (out-of-court play authorised): ball over the sidewall or through the door – 'the point is lost when the ball bounces for a second time' or touches an element outside; Rule 14.1.j: 'If the ball is hit from outside the court the return will be valid if the points previous to this Rule are fulfilled.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro volley the ball outside the court?",
+     "figure": "run",
+     "claim": "The smash bounces and flies out the door. He runs out and hits it before it lands. The rally goes on."
+    },
+    {
+     "type": "scene",
+     "text": "The smash bounces and flies out the door. He hits it before it lands.",
+     "scene": {
+      "view": "side",
+      "net": 120,
+      "fence": [
+       [
+        600,
+        300,
+        560
+       ]
+      ],
+      "figures": [
+       {
+        "x": 800,
+        "y": 528,
+        "pose": "reach",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M60 300 L 420 700 Q 600 520, 760 420"
+      ],
+      "ball": [
+       760,
+       420
+      ],
+      "alt": "Side view: the ball bounces on court, flies out through the door and the player outside hits it in the air"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Hit before it lands:\n**play on**.",
+     "source": "FIP rules · Rule 13 + 14"
+    }
+   ],
+   "caption": "Padel pro move: the volley outside the court. 🏃\n\nThe smash bounces and flies out the door. The court has space outside, so the pro sprints out and hits it in the air. Still in play?\n\nSend it to the partner who never runs out for a ball.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-05-pm",
+   "slot": "2026-12-05T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.ball-lands-in-corner",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 14.1.i: correct return if the ball bounces in the opponent's court at the corner where wall meets floor",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your shot lands right in the corner?",
+     "claim": "Your shot lands exactly where their back glass meets the floor. The rally goes on.",
+     "cover": "versus"
+    },
+    {
+     "type": "scene",
+     "text": "Your shot lands exactly where their back glass meets the floor.",
+     "scene": {
+      "view": "side",
+      "net": 300,
+      "glass": [
+       [
+        860,
+        260
+       ]
+      ],
+      "figures": [
+       {
+        "x": 120,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M200 460 Q 520 120, 852 690"
+      ],
+      "ball": [
+       836,
+       676
+      ],
+      "alt": "Side view: a shot lands in the corner between the floor and the back glass on the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "The corner counts as\na **good bounce** – play on.",
+     "source": "FIP rules · Rule 14"
+    }
+   ],
+   "caption": "Padel rule: the corner shot. 📐\n\nYour shot lands exactly in the corner of floor and back glass. Good bounce – or glass first?\n\nSend this to the friend who argues every corner ball.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-06-am",
+   "slot": "2026-12-06T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.let-on-second-serve",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 9.2: 'If there is a \"let\" on the first serve, it should be the complete point repeted, then the server has the right to have two (2) serves.' 9.2.c: if the net or let is on the second serve, only the second serve is repeated",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your second serve clips the net?",
+     "claim": "Your second serve clips the net and lands in the box. You get two new serves."
+    },
+    {
+     "type": "scene",
+     "text": "Your second serve clips the net and lands in the box.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 150,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M230 470 Q 350 420, 452 568 Q 520 520, 620 700"
+      ],
+      "ball": [
+       620,
+       676
+      ],
+      "alt": "Side view: the serve touches the net and then bounces in the service box on the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "You get two new serves."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Only the **second serve**\nis repeated.",
+     "source": "FIP rules · Rule 9"
+    }
+   ],
+   "caption": "Padel serve rule: the net cord on your second serve. 🥅\n\nYour second serve clips the net and lands in. Do you get a fresh start with two serves?\n\nSend this to the partner who always wants a second chance.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelserve",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-06-pm",
+   "slot": "2026-12-06T17:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.jobs",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 / World Padel Impact (FIP × OpenEconomics, 14.10.2026; via thepadelpaper.com + actu-padel.com): 'more than 235,000 jobs' (235,663 FTE), GDP €8.615 bn. Gegencheck Global Padel Report 2026 (Playtomic/PwC): keine Arbeitsplatzzahl – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How many jobs does padel create worldwide?",
+     "claim": "Padel supports more than 235,000 jobs worldwide.",
+     "cover": "photo",
+     "photo": "wek3awxOnAA",
+     "photo_focus": [
+      0.5,
+      0.55
+     ],
+     "photo_zoom": 1.25,
+     "photo_place": "left"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "180,000",
+      "210,000",
+      "235,000"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "235,000+",
+     "text": "full-time jobs worldwide.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Padel adds to world GDP:",
+     "big": "€8.6bn",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel jobs: how many people work in padel? 💼\n\nCoaches, club staff, court builders – how many jobs does padel create worldwide? Guess, then swipe.\n\nSend it to the friend who wants to turn padel into a job.\n\nPhoto: Sergio Contreras / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelbusiness",
+    "padelworld"
+   ]
+  }
+ ]
+}

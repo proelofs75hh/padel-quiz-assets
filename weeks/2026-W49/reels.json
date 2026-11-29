@@ -1,0 +1,189 @@
+{
+ "reels": [
+  {
+   "id": "2026-11-30-reel",
+   "slot": "2026-11-30T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.light-min-height",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – lighting: lights must be at least 6 m above the ground (to the underside of the projector); minimum free height over the court 6 m",
+   "caption": "Padel court lights: how high do they hang? 💡\n\nWatch and make your call – then send it to the friend whose lobs always hit the lights.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "Court lights must hang at least 6 m high.",
+    "verdict": "FAIR",
+    "pill": "6 m+",
+    "line": "Lights: at least **6 m**\nabove the floor.",
+    "source": "FIP rules · Court",
+    "rows": [
+     [
+      "Free height",
+      "6 m+",
+      true
+     ],
+     [
+      "Lights",
+      "6 m+",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-reel",
+   "slot": "2026-12-01T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.booking-revenue-share",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC; via padelbiz.it 3.6.2026 and actu-padel.com 10.6.2026): court reservations average 68% of club GMV. Gegencheck FIP World Padel Report 2026: keine Zahl zum Club-Umsatzmix – kein Widerspruch",
+   "caption": "Padel club business: where does the money come from? 💶\n\nGuess the number before it stops – then send it to the friend who wants to open a padel club.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelbusiness",
+    "padelclub"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Court bookings bring in less than half of club sales.",
+    "verdict": "FAULT",
+    "pill": "About 68%",
+    "line": "Bookings: about **68%**\nof club sales.",
+    "number": 68,
+    "decimals": 0,
+    "marker": 50,
+    "unit": "% of club sales from court bookings",
+    "marker_label": "claim",
+    "source": "Global Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-02-reel",
+   "slot": "2026-12-02T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.time-between-points",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 2.4: 'A maximum of twenty (20) seconds is allowed between points.'",
+   "caption": "Padel time rule: how long between points? ⏱️\n\nWatch and make your call – then send it to the partner who ties his shoes after every point.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "You get 30 seconds between points.",
+    "verdict": "FAULT",
+    "pill": "Max 20 s",
+    "line": "Max **20 seconds**\nbetween points.",
+    "source": "FIP rules · Rule 2"
+   }
+  },
+  {
+   "id": "2026-12-03-reel",
+   "slot": "2026-12-03T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.court-size-tolerance",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court: 'The court is a rectangle 10 meters wide by 20 meters long (interior measurements) with a 0.5% tolerance.' (0.5 % of 20 m = 10 cm)",
+   "caption": "Padel court size: does it have to be exactly 20 m? 📏\n\nWatch and make your call – then send it to the friend who swears his club's court is too short.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Gear",
+    "claim": "A 19.9 m long padel court is allowed.",
+    "verdict": "FAIR",
+    "pill": "0.5 %",
+    "line": "**0.5 %** tolerance:\n20 m ± 10 cm.",
+    "source": "FIP rules · Court"
+   }
+  },
+  {
+   "id": "2026-12-04-reel",
+   "slot": "2026-12-04T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.serve-wrong-box",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 6.5: serve diagonally into the receiver's box; Rule 7.1.c: fault if 'The ball bounces outside the receiver's service box'",
+   "caption": "Padel serve rule: straight or diagonal? ↗️\n\nWatch and make your call – then send it to the beginner in your group.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelserve",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "refs_view",
+    "label": "Rules",
+    "claim": "Your serve lands in the box straight ahead. It's a good serve.",
+    "verdict": "FAULT",
+    "pill": "Fault",
+    "line": "The serve must go\n**diagonally**.",
+    "source": "FIP rules · Rule 7",
+    "diagram": "serve-wrong-box",
+    "ring": "neutral"
+   }
+  },
+  {
+   "id": "2026-12-05-reel",
+   "slot": "2026-12-05T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.registered-players-growth",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via actu-padel.com): 1.11 million federation-registered players, up 30.5 %. Gegencheck Global Padel Report 2026 (Playtomic): nennt 'über 850.000' föderierte Spieler (Vorjahresstand) – kein Widerspruch zum Wachstum",
+   "caption": "Padel licences: how fast is federated padel growing? 📈\n\nGuess the number before it stops – then send it to the friend who still hasn't joined a club team.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "padellife"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Federation players grew by less than 10% in one year.",
+    "verdict": "FAULT",
+    "pill": "+30.5%",
+    "line": "Up **30.5%** to\n1.11 million players.",
+    "number": 30.5,
+    "decimals": 1,
+    "marker": 10,
+    "unit": "% more federation players",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-06-reel",
+   "slot": "2026-12-06T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.set-break-length",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 2.6: 'A maximum rest period of one hundred twenty (120) seconds will be granted at the end of each set.'",
+   "caption": "Padel time rule: how long is the break after a set? ⏸️\n\nWatch and make your call – then send it to the partner who needs a snack after every set.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "You get 2 minutes of rest after each set.",
+    "verdict": "FAIR",
+    "pill": "120 s",
+    "line": "Up to **120 seconds**\nafter each set.",
+    "source": "FIP rules · Rule 2"
+   }
+  }
+ ]
+}
