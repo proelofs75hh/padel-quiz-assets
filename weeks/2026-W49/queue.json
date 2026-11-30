@@ -48,10 +48,14 @@
    ],
    "caption": "Padel net rule: it's not only the racket that counts. 👕\n\nYou stretch for a drop shot – and your shirt just brushes the net. Play on? Same rule for every player, from club level to the pros.\n\nSend it to the partner who plays in an XXL shirt.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "755e7d0851",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18135138662508721",
+    "permalink": "https://www.instagram.com/p/DgX157IjrcN/",
+    "at": "2026-11-30T17:32:59+01:00"
+   },
+   "error": "",
    "attempts": 2
   },
   {
