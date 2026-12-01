@@ -127,10 +127,14 @@
    ],
    "caption": "Padel rule: the spare ball on the court. 🎾🎾\n\nYour shot lands right on a spare ball they left lying around. Replay – or keep playing?\n\nSend this to the pair who never pick up their balls between points.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "ae3cf1040e",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18119345318118224",
+    "permalink": "https://www.instagram.com/p/Dgaal6Jl_9G/",
+    "at": "2026-12-01T17:32:03+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
