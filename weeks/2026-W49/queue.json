@@ -306,10 +306,14 @@
    "cover": "weeks/2026-W49/reels/2026-12-03-reel.cover.jpg",
    "caption": "Padel court size: does it have to be exactly 20 m? 📏\n\nWatch and make your call – then send it to the friend who swears his club's court is too short.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelgear #padelquiz",
    "rev": "04f8ef266e",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "container 18161829817515730 status ERROR",
+   "published": {
+    "media_id": "18495206044129872",
+    "permalink": "https://www.instagram.com/reel/Dgf1XnlxoN7/",
+    "at": "2026-12-03T20:02:44+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
