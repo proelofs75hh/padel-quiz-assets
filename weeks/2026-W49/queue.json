@@ -363,10 +363,14 @@
    ],
    "caption": "Padel court colours: which floors are allowed? 🎨\n\nA padel court floor can be black. Fair or fault?\n\nSend it to the friend who wants a club with an all-black court.\n\nPhoto: Vincenzo Morelli / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelrules #padelquiz",
    "rev": "a995d76955",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18001208351835200",
+    "permalink": "https://www.instagram.com/p/DgiJBMDGufe/",
+    "at": "2026-12-04T17:32:26+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
