@@ -335,10 +335,14 @@
    ],
    "caption": "Women in padel: how many players are female? 🙋‍♀️\n\nWhat share of the world's padel players are women? Guess first, then swipe.\n\nSend it to the friend who thinks padel is a guys' thing.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelworld #womenspadel",
    "rev": "c82d4d0f9b",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18654825190051935",
+    "permalink": "https://www.instagram.com/p/DghEa2NEXit/",
+    "at": "2026-12-04T07:33:09+01:00"
+   },
+   "error": "",
    "attempts": 2
   },
   {
