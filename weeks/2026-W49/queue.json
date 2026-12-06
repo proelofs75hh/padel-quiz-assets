@@ -494,10 +494,14 @@
    ],
    "caption": "Padel serve rule: the net cord on your second serve. 🥅\n\nYour second serve clips the net and lands in. Do you get a fresh start with two serves?\n\nSend this to the partner who always wants a second chance.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
    "rev": "66beb220a1",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18133478296874111",
+    "permalink": "https://www.instagram.com/p/DgmN6yEmpjH/",
+    "at": "2026-12-06T07:32:22+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
