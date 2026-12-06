@@ -1,0 +1,737 @@
+{
+ "week": "2026-W50",
+ "note": "Built by the Sunday run 6 Dec 2026 – 3 posts a day (14 carousels + 7 reels)",
+ "timezone": "Europe/Berlin",
+ "posts": [
+  {
+   "id": "2026-12-07-am",
+   "slot": "2026-12-07T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.racket-core",
+   "difficulty": "easy",
+   "fact_source": "HEAD – How To Make A Padel Racquet ('The foam filling inside the shovel gives stiffness depending on the density of the material'); Padelbrowser – Padel racket core: EVA vs foam explained (core = 'That thick slab of rubber between the faces', EVA or polyethylene foam). Markenneutral formuliert.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What is inside a padel racket?",
+     "claim": "Padel rackets are hollow inside."
+    },
+    {
+     "type": "claim",
+     "text": "Padel rackets are hollow inside."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Inside: a **foam core**\n(EVA or PE foam).",
+     "source": "HEAD · Padelbrowser"
+    }
+   ],
+   "caption": "Padel racket core: what's really inside? 🔬\n\nPadel rackets are hollow inside. Fair or fault?\n\nSend it to the friend who knocks on his racket like a door.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelracket",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-07-pm",
+   "slot": "2026-12-07T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.volley-hits-opponent-arm",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 14.1.a: correct return if the ball, after being struck, 'les da en el cuerpo o en alguna parte de la ropa o en la propia pala' (hits the opponents' body, clothing or racket)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your volley hits an opponent?",
+     "claim": "Your volley hits an opponent's arm before it bounces. The point is replayed.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 330,
+        "y": 528,
+        "pose": "reach"
+       },
+       {
+        "x": 620,
+        "y": 528,
+        "pose": "shrug",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M400 440 Q 500 360, 600 430"
+      ],
+      "ball": [
+       600,
+       430
+      ],
+      "alt": "Side view: a volley flies over the net and hits the arm of the opponent at the net"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Your volley hits an opponent's arm before it bounces.",
+     "text": "The point is replayed."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "It hit them first:\n**your point**.",
+     "source": "FIP rules · Rule 14"
+    }
+   ],
+   "caption": "Padel volley rule: the ball that hits a player. 💥\n\nYour volley hits the opponent's arm before it bounces. Replay – or is it decided?\n\nSend this to the partner who always stands too close to the net.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-08-am",
+   "slot": "2026-12-08T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.ball-from-next-court",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 10.1.b: let (point replayed) if 'Cualquier elemento extraño al partido que se está jugando invade el espacio de la pista'; 10.1.e: the player 'deberá hacerlo saber de inmediato al Juez Árbitro y no dejar que el punto en disputa continúe'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if a ball from the next court rolls in?",
+     "claim": "Mid-rally, a ball from the next court rolls onto your side. The point is replayed.",
+     "cover": "photo",
+     "photo": "qBXveRormj0",
+     "photo_focus": [
+      0.5,
+      0.62
+     ],
+     "photo_zoom": 1.05,
+     "photo_place": "right"
+    },
+    {
+     "type": "scene",
+     "text": "Mid-rally, a ball from the next court rolls onto your side.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 200,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M0 690 L 300 690"
+      ],
+      "paths": [
+       "M280 470 Q 470 240, 720 640"
+      ],
+      "ball": [
+       300,
+       676
+      ],
+      "alt": "Side view: during a rally a second ball rolls across the floor on the player's side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The point is replayed."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "**Replay** – but call it\nstraight away.",
+     "source": "FIP rules · Rule 10"
+    }
+   ],
+   "caption": "Padel rule: a ball rolls in from the next court. 🎾➡️\n\nMid-rally, a stray ball rolls onto your side. Play on – or replay the point?\n\nSend it to your Saturday group – it happens every week.\n\nPhoto: erjola qerimi / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-08-pm",
+   "slot": "2026-12-08T17:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.foot-under-net",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.a: point lost if a player, racket or anything carried 'toca alguna parte de la red, incluidos los postes, o el terreno de la parte del campo contrario' while the ball is in play",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro's foot slide under the net?",
+     "figure": "run",
+     "claim": "At the net, his foot slides under it onto their side. The rally goes on."
+    },
+    {
+     "type": "scene",
+     "text": "At the net, his foot slides under it onto their side.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 400,
+        "y": 528,
+        "pose": "reach"
+       }
+      ],
+      "path": [
+       "M880 380 Q 700 260, 560 520"
+      ],
+      "ball": [
+       560,
+       520
+      ],
+      "marks": [
+       [
+        500,
+        690
+       ]
+      ],
+      "alt": "Side view: a player lunges at the net and his foot slides under the net onto the other side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Their side is off-limits:\n**point lost**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel pro move: the slide at the net. 🦶\n\nThe pro lunges for a short ball and his foot slides under the net onto their side. Does the rally go on?\n\nSend it to the partner who always ends up on the net.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-09-am",
+   "slot": "2026-12-09T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.top-vs-bottom-clubs",
+   "difficulty": "easy",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC, 28.5.2026; Pressemitteilung via padel-22.prowly.com + padelbusinessmagazine.com): top-performing clubs generate 'up to five times more booking revenue per court per month' than bottom performers; 'Nine out of ten' top clubs offer off-court services. Gegencheck FIP World Padel Report 2026: keine Club-Umsatzzahlen – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How much more do top clubs earn per court?",
+     "claim": "Top padel clubs earn up to 5 times more per court than the weakest.",
+     "cover": "digits",
+     "digits": "?×"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "4×",
+      "4.5×",
+      "5×"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "5×",
+     "text": "more booking money per court.",
+     "source": "Global Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Top clubs with off-court extras:",
+     "big": "9 in 10",
+     "source": "Global Padel Report 2026"
+    }
+   ],
+   "caption": "Padel club business: why some clubs earn so much more. 💶\n\nTwo clubs, same number of courts. How much more does the top club earn per court? Guess, then swipe.\n\nSend it to the friend who dreams of opening a padel club.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelbusiness",
+    "padelclub"
+   ]
+  },
+  {
+   "id": "2026-12-09-pm",
+   "slot": "2026-12-09T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.serve-fence-after-second-bounce",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7: service fault only if the ball 'toca la malla metálica que delimita el campo antes del segundo bote' – after the second bounce the receiver has missed it and the server wins the point (Rule 13.1.c)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can your serve hit the fence after two bounces?",
+     "claim": "Your serve lands in the box, bounces twice, then rolls into the fence. You win the point.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 300,
+      "fence": [
+       [
+        860,
+        380,
+        700
+       ]
+      ],
+      "figures": [
+       {
+        "x": 110,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M180 470 Q 300 400, 500 690 Q 600 560, 700 690 L 856 690"
+      ],
+      "ball": [
+       836,
+       676
+      ],
+      "alt": "Side view: a serve bounces twice on the other side and then rolls into the fence"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Good serve. It bounces twice, then hits the fence.",
+     "text": "You win the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Fence after the 2nd bounce:\n**your point**.",
+     "source": "FIP rules · Rule 7"
+    }
+   ],
+   "caption": "Padel serve rule: the fence after two bounces. ⛓️\n\nYour serve lands in, bounces twice and rolls into the fence. Fault – or your point? One detail decides.\n\nSend this to the partner who calls every fence ball a fault.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelserve",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-10-am",
+   "slot": "2026-12-10T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.golden-point-side-choice",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 1 (Punto de Oro / Star Point): 'La pareja restadora elegirá si quiere recibir el servicio del lado derecho o del lado izquierdo de la pista.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Who picks the side on golden point?",
+     "claim": "40–40, golden point: the serving team chooses the side.",
+     "cover": "photo",
+     "photo": "CNvq_LjZFB4",
+     "photo_focus": [
+      0.5,
+      0.5
+     ],
+     "photo_zoom": 1.3,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "40–40, golden point. One point decides the game.",
+     "scene": {
+      "view": "top",
+      "marks": [
+       [
+        352,
+        240
+       ],
+       [
+        552,
+        240
+       ]
+      ],
+      "ball": [
+       552,
+       600
+      ],
+      "alt": "Court from above: the two receivers wait in the left and right service box for the deciding point"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The serving team chooses the side."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "The **receivers** choose\nleft or right.",
+     "source": "FIP rules · Rule 1"
+    }
+   ],
+   "caption": "Padel golden point rule: who chooses the side? 🥇\n\n40–40, golden point. Server's choice – or receivers' choice?\n\nSend it to the pair who argue about this every single match.\n\nPhoto: Vincenzo Morelli / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-10-pm",
+   "slot": "2026-12-10T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.side-door-size",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – access: one access per side: 'el hueco libre ha de tener un mínimo de 1,05 x 2,00 metros y un máximo de 2,20 x 2,20 metros'; two accesses per side: each 'mínimo de 0,72 x 2,00 metros y un máximo de 1,10 x 2,20 metros'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How wide can a padel court door be?",
+     "claim": "With one door per side, the opening can be 2.2 m wide.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "One side door can be 2.2 m wide."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "One door: up to\n**2.2 × 2.2 m**.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court doors: how big can the opening be? 🚪\n\nOne side door can be 2.2 m wide. Fair or fault?\n\nSend it to the friend who always runs out the door for the ball.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelrules",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-11-am",
+   "slot": "2026-12-11T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.court-orientation",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court: 'Se recomienda que el eje longitudinal del campo en instalaciones al aire libre sea N-S'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Which way should an outdoor court point?",
+     "claim": "Outdoor padel courts should run north to south.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "Outdoor courts should run north to south."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "FIP recommends:\n**north–south**.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court orientation: does the direction matter? 🧭\n\nOutdoor courts should run north to south. Fair or fault?\n\nSend it to the friend who always gets the sun in his eyes.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelquiz",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-11-pm",
+   "slot": "2026-12-11T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.out-door-no-outside-play",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.d (no out-of-court play): point lost when the ball, after a correct bounce on your side, leaves 'por encima de los límites superiores ... o por la puerta'; Rule 14.1.d: the bounce on the opponent's court and then out is a correct return",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if their smash bounces out the door?",
+     "claim": "No space outside the court. Their smash bounces on your side and flies out the door. You lose the point.",
+     "cover": "photo",
+     "photo": "d22xkdewTnQ",
+     "photo_focus": [
+      0.35,
+      0.55
+     ],
+     "photo_zoom": 1.4,
+     "photo_place": "right"
+    },
+    {
+     "type": "scene",
+     "text": "No space outside. Their smash bounces, then flies out the door.",
+     "scene": {
+      "view": "side",
+      "net": 120,
+      "figures": [
+       {
+        "x": 600,
+        "y": 528,
+        "pose": "run",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M60 300 L 420 700 Q 640 460, 904 400"
+      ],
+      "ball": [
+       880,
+       410
+      ],
+      "alt": "Side view: the smash bounces on the player's side and flies out of the court through the door"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "You lose the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "No outside play:\n**their point**.",
+     "source": "FIP rules · Rule 13 + 14"
+    }
+   ],
+   "caption": "Padel rule: the smash out the door. 🚪💨\n\nTheir smash bounces on your side and flies out the door – and your club has no space outside. Whose point?\n\nSend it to the friend who always wants to run out after it.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-12-am",
+   "slot": "2026-12-12T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.both-swing-one-hits",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.1.o: point lost if both partners hit the ball; Note: 'No se considera doble toque cuando dos jugadores intentan golpear la pelota simultáneamente pero sólo uno la golpea'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if both pros swing at the same ball?",
+     "figure": "smash",
+     "claim": "Both partners swing at the ball. Only one of them hits it. They lose the point."
+    },
+    {
+     "type": "scene",
+     "text": "Both partners swing at the ball. Only one hits it.",
+     "scene": {
+      "view": "side",
+      "net": 120,
+      "figures": [
+       {
+        "x": 380,
+        "y": 528,
+        "pose": "swing",
+        "mirror": true
+       },
+       {
+        "x": 560,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M60 300 Q 260 120, 470 400"
+      ],
+      "ball": [
+       470,
+       400
+      ],
+      "alt": "Side view: two partners swing at the same ball in the middle of their court"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "They lose the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Only one touched it:\n**play on**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel pro move: two rackets, one ball. ⚔️\n\nBoth pros go for the ball down the middle. Only one actually hits it. Point lost – or play on?\n\nSend this to your partner – you know the 'mine!' moment.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-12-pm",
+   "slot": "2026-12-12T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.racket-no-smart-device",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Racket: the racket must be 'libre de cualquier tipo de dispositivo que pueda comunicar, avisar o dar instrucciones' to the player",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a racket have a chip that gives you tips?",
+     "claim": "A racket can have a chip that gives you tips.",
+     "cover": "zoom"
+    },
+    {
+     "type": "claim",
+     "text": "A racket can have a chip that gives you tips."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "**No devices** that send\ninfo or tips.",
+     "source": "FIP rules · Racket"
+    }
+   ],
+   "caption": "Padel racket rules: smart rackets? 📲\n\nA racket can have a chip that gives you tips during the match. Fair or fault?\n\nSend it to the gadget fan in your group.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelrules",
+    "padelgear"
+   ]
+  },
+  {
+   "id": "2026-12-13-am",
+   "slot": "2026-12-13T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.gear-growth-rate",
+   "difficulty": "medium",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC, 28.5.2026; via padel-22.prowly.com + padelbusinessmagazine.com): equipment market '598 million euros' in 2025, '34% CAGR since 2019'. Gegencheck FIP World Padel Report 2026: keine Zahl zum Ausrüstungsmarkt – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How fast has padel gear grown each year?",
+     "claim": "Padel gear sales grew 34% a year since 2019.",
+     "cover": "photo",
+     "photo": "uJlPtLTZT7c",
+     "photo_focus": [
+      0.7,
+      0.75
+     ],
+     "photo_zoom": 1.5,
+     "photo_place": "left"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "24%",
+      "29%",
+      "34%"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "34%",
+     "text": "growth a year since 2019.",
+     "source": "Global Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Gear sales in 2025:",
+     "big": "€598m",
+     "source": "Global Padel Report 2026"
+    }
+   ],
+   "caption": "Padel gear market: how fast is it growing? 📈\n\nRackets, balls, bags – how much has padel gear grown each year since 2019? Guess, then swipe.\n\nSend it to the friend who buys a new racket every season.\n\nPhoto: Oskar Hagberg / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelbusiness",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-13-pm",
+   "slot": "2026-12-13T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.por-cuatro",
+   "difficulty": "medium",
+   "fact_source": "Padel Addict – Remate por 4 metros (Trainer Manu Martín): 'rematar hacia abajo con el objetivo de sacar la pelota de la pista' (over the 4 m back wall), played from very close to the net; Tennis Warehouse Padel Terminology: Por cuatro = 'A winner that goes upper than the 4m back wall'",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Por cuatro",
+     "say": "[por KWAH-tro] · “by four”",
+     "q": "What is the main goal of a por cuatro?",
+     "claim": "Its main goal is to push the opponents back.",
+     "scene": {
+      "view": "side",
+      "net": 300,
+      "figures": [
+       {
+        "x": 380,
+        "y": 528,
+        "pose": "smash"
+       }
+      ],
+      "path": [
+       "M880 260 Q 640 40, 440 230"
+      ],
+      "ball": [
+       440,
+       230
+      ],
+      "alt": "Side view: a player close to the net meets a high ball above his head"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to push the opponents back."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal: ball\n**out over the back wall**.",
+     "desc": "A steep smash from near the net that bounces out over the 4 m back wall.",
+     "source": "Padel Addict · Tennis Warehouse"
+    }
+   ],
+   "caption": "Por cuatro in padel: the smash that leaves the court. 🚀\n\nIts main goal is to push the opponents back. Fair or fault?\n\nSend it to the partner who tries this on every lob.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padelquiz",
+    "padellife"
+   ]
+  }
+ ]
+}

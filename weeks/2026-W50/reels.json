@@ -1,0 +1,187 @@
+{
+ "reels": [
+  {
+   "id": "2026-12-07-reel",
+   "slot": "2026-12-07T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.uk-peak-booking-difficulty",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC, 28.5.2026; via padel-22.prowly.com + padelbusinessmagazine.com): in the UK 'approximately half of players report difficulty booking at peak times'. Gegencheck FIP World Padel Report 2026: keine Zahl dazu – kein Widerspruch",
+   "caption": "UK padel courts: how hard is it to book at peak time? 📅\n\nGuess the number before it stops – then send it to the friend who books courts at midnight.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padeluk",
+    "padelclub"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Fewer than 1 in 4 UK players struggle to book at peak time.",
+    "verdict": "FAULT",
+    "pill": "About half",
+    "line": "About **half** struggle\nto book at peak time.",
+    "number": 50,
+    "decimals": 0,
+    "marker": 25,
+    "unit": "% of UK players struggle at peak time",
+    "marker_label": "claim",
+    "source": "Global Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-08-reel",
+   "slot": "2026-12-08T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.fence-hole-size",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – metal mesh: openings 'no sea inferior a 5 cm ni superior a 7,08 cm'",
+   "caption": "Padel court fence: how big can the holes be? 🕸️\n\nWatch and make your call – then send it to the friend whose ball always gets stuck in the fence.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "The holes in the fence can be 7 cm wide.",
+    "verdict": "FAIR",
+    "pill": "5–7.08 cm",
+    "line": "Fence holes: **5 to 7.08 cm**.",
+    "source": "FIP rules · Court",
+    "rows": [
+     [
+      "Min",
+      "5 cm",
+      true
+     ],
+     [
+      "Max",
+      "7.08 cm",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-reel",
+   "slot": "2026-12-09T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.injury-treatment-time",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 2.14: for a treatable injury 'se le otorgarán 3 minutos para su atención o recuperación'",
+   "caption": "Padel time rule: how long can you treat an injury? 🩹\n\nWatch and make your call – then send it to the partner who always pulls something in the third set.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "An injured player gets 3 minutes of treatment.",
+    "verdict": "FAIR",
+    "pill": "3 min",
+    "line": "**3 minutes** for\ntreatment.",
+    "source": "FIP rules · Rule 2"
+   }
+  },
+  {
+   "id": "2026-12-10-reel",
+   "slot": "2026-12-10T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.gdp-multiplier",
+   "fact_source": "FIP World Padel Report 2026 / World Padel Impact (FIP × OpenEconomics, 14.10.2026; via actu-padel.com): multiplier €1.26 of GDP for every euro spent on padel. Gegencheck Global Padel Report 2026 (Playtomic): keine Multiplikator-Zahl – kein Widerspruch",
+   "caption": "Padel economy: what does every euro spent on padel bring? 💶\n\nGuess the number before it stops – then send it to the friend who says padel is just a hobby.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelbusiness",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Every €1 spent on padel adds less than €1 to GDP.",
+    "verdict": "FAULT",
+    "pill": "€1.26",
+    "line": "Every €1 spent adds\n**€1.26** to GDP.",
+    "number": 1.26,
+    "decimals": 2,
+    "marker": 1,
+    "unit": "€ of GDP for every €1 spent",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-11-reel",
+   "slot": "2026-12-11T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.walkover-late-arrival",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 2.1: 'El Juez Árbitro dará por perdido el partido (WO)' if a player is not ready to play '10 minutos después de la hora prevista para el inicio del mismo'",
+   "caption": "Padel match rule: how late can you be? ⏰\n\nWatch and make your call – then send it to the partner who is always 'five minutes away'.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padellife"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "You can be 15 minutes late before you lose the match.",
+    "verdict": "FAULT",
+    "pill": "10 min",
+    "line": "After **10 minutes**,\nthe match is lost.",
+    "source": "FIP rules · Rule 2"
+   }
+  },
+  {
+   "id": "2026-12-12-reel",
+   "slot": "2026-12-12T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.racket-reflective-surface",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Racket: 'no podrá tener elementos reflectantes o sonoros'",
+   "caption": "Padel racket rules: can your racket shine like a mirror? ✨\n\nWatch and make your call – then send it to the friend with the flashiest racket in the club.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Gear",
+    "claim": "A racket can have a shiny mirror finish.",
+    "verdict": "FAULT",
+    "pill": "Not allowed",
+    "line": "No **reflective** or\n**noisy** parts.",
+    "source": "FIP rules · Racket"
+   }
+  },
+  {
+   "id": "2026-12-13-reel",
+   "slot": "2026-12-13T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.warmup-after-interruption",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 2.11: after an interruption from external causes – up to 5 minutes: no warm-up; 5–20 minutes: 1 minute; more than 20 minutes: 3 minutes",
+   "caption": "Padel rule: warming up again after a break. 🌧️\n\nWatch and make your call – then send it to the friend who plays outdoors in every weather.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "After a 10-minute break, you get 3 minutes to warm up.",
+    "verdict": "FAULT",
+    "pill": "1 min",
+    "line": "5–20 min break:\n**1 minute** warm-up.",
+    "source": "FIP rules · Rule 2"
+   }
+  }
+ ]
+}
