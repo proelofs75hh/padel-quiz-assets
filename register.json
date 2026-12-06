@@ -1625,6 +1625,195 @@
    "claim": "You get 2 minutes of rest after each set.",
    "verdict": "FAIR",
    "format": "reel"
+  },
+  {
+   "id": "2026-12-07-am",
+   "date": "2026-12-07",
+   "pillar": "gear",
+   "topic_key": "gear.racket-core",
+   "claim": "Padel rackets are hollow inside.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-07-pm",
+   "date": "2026-12-07",
+   "pillar": "rules",
+   "topic_key": "rule.volley-hits-opponent-arm",
+   "claim": "Your volley hits an opponent's arm before it bounces. The point is replayed.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-08-am",
+   "date": "2026-12-08",
+   "pillar": "rules",
+   "topic_key": "rule.ball-from-next-court",
+   "claim": "Mid-rally, a ball from the next court rolls onto your side. The point is replayed.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-08-pm",
+   "date": "2026-12-08",
+   "pillar": "pros",
+   "topic_key": "pros.foot-under-net",
+   "claim": "At the net, his foot slides under it onto their side. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-09-am",
+   "date": "2026-12-09",
+   "pillar": "market",
+   "topic_key": "market.top-vs-bottom-clubs",
+   "claim": "Top padel clubs earn up to 5 times more per court than the weakest.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-09-pm",
+   "date": "2026-12-09",
+   "pillar": "rules",
+   "topic_key": "rule.serve-fence-after-second-bounce",
+   "claim": "Your serve lands in the box, bounces twice, then rolls into the fence. You win the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-10-am",
+   "date": "2026-12-10",
+   "pillar": "rules",
+   "topic_key": "rule.golden-point-side-choice",
+   "claim": "40–40, golden point: the serving team chooses the side.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-10-pm",
+   "date": "2026-12-10",
+   "pillar": "gear",
+   "topic_key": "gear.side-door-size",
+   "claim": "With one door per side, the opening can be 2.2 m wide.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-11-am",
+   "date": "2026-12-11",
+   "pillar": "gear",
+   "topic_key": "gear.court-orientation",
+   "claim": "Outdoor padel courts should run north to south.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-11-pm",
+   "date": "2026-12-11",
+   "pillar": "rules",
+   "topic_key": "rule.out-door-no-outside-play",
+   "claim": "No space outside the court. Their smash bounces on your side and flies out the door. You lose the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-12-am",
+   "date": "2026-12-12",
+   "pillar": "pros",
+   "topic_key": "pros.both-swing-one-hits",
+   "claim": "Both partners swing at the ball. Only one of them hits it. They lose the point.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-12-pm",
+   "date": "2026-12-12",
+   "pillar": "gear",
+   "topic_key": "gear.racket-no-smart-device",
+   "claim": "A racket can have a chip that gives you tips.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-13-am",
+   "date": "2026-12-13",
+   "pillar": "market",
+   "topic_key": "market.gear-growth-rate",
+   "claim": "Padel gear sales grew 34% a year since 2019.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-13-pm",
+   "date": "2026-12-13",
+   "pillar": "lingo",
+   "topic_key": "lingo.por-cuatro",
+   "claim": "Its main goal is to push the opponents back.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-07-reel",
+   "date": "2026-12-07",
+   "pillar": "market",
+   "topic_key": "market.uk-peak-booking-difficulty",
+   "claim": "Fewer than 1 in 4 UK players struggle to book at peak time.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-08-reel",
+   "date": "2026-12-08",
+   "pillar": "gear",
+   "topic_key": "gear.fence-hole-size",
+   "claim": "The holes in the fence can be 7 cm wide.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-09-reel",
+   "date": "2026-12-09",
+   "pillar": "rules",
+   "topic_key": "rule.injury-treatment-time",
+   "claim": "An injured player gets 3 minutes of treatment.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-10-reel",
+   "date": "2026-12-10",
+   "pillar": "market",
+   "topic_key": "market.gdp-multiplier",
+   "claim": "Every €1 spent on padel adds less than €1 to GDP.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-11-reel",
+   "date": "2026-12-11",
+   "pillar": "rules",
+   "topic_key": "rule.walkover-late-arrival",
+   "claim": "You can be 15 minutes late before you lose the match.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-12-reel",
+   "date": "2026-12-12",
+   "pillar": "gear",
+   "topic_key": "gear.racket-reflective-surface",
+   "claim": "A racket can have a shiny mirror finish.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-13-reel",
+   "date": "2026-12-13",
+   "pillar": "rules",
+   "topic_key": "rule.warmup-after-interruption",
+   "claim": "After a 10-minute break, you get 3 minutes to warm up.",
+   "verdict": "FAULT",
+   "format": "reel"
   }
  ]
 }
