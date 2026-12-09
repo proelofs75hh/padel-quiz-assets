@@ -110,13 +110,13 @@
      "q": "What if a ball from the next court rolls in?",
      "claim": "Mid-rally, a ball from the next court rolls onto your side. The point is replayed.",
      "cover": "photo",
-     "photo": "qBXveRormj0",
+     "photo": "sibphuZs1AQ",
      "photo_focus": [
-      0.5,
-      0.62
+      0.72,
+      0.8
      ],
-     "photo_zoom": 1.05,
-     "photo_place": "right"
+     "photo_zoom": 2.4,
+     "photo_place": "left"
     },
     {
      "type": "scene",
@@ -278,13 +278,13 @@
    "pillar": "rules",
    "series": "settle",
    "topic_key": "rule.serve-fence-after-second-bounce",
-   "difficulty": "tricky",
+   "difficulty": "medium",
    "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7: service fault only if the ball 'toca la malla metálica que delimita el campo antes del segundo bote' – after the second bounce the receiver has missed it and the server wins the point (Rule 13.1.c)",
    "slides": [
     {
      "type": "q",
-     "q": "Can your serve hit the fence after two bounces?",
-     "claim": "Your serve lands in the box, bounces twice, then rolls into the fence. You win the point.",
+     "q": "Can a serve that hits the fence still win?",
+     "claim": "Your serve lands in. Your opponent misses it, then it rolls into the fence. You win the point.",
      "cover": "scene",
      "scene": {
       "view": "side",
@@ -301,31 +301,37 @@
         "x": 110,
         "y": 528,
         "pose": "swing"
+       },
+       {
+        "x": 640,
+        "y": 528,
+        "pose": "reach",
+        "mirror": true
        }
       ],
       "path": [
-       "M180 470 Q 300 400, 500 690 Q 600 560, 700 690 L 856 690"
+       "M180 470 Q 300 400, 500 690 Q 600 380, 740 690 L 856 690"
       ],
       "ball": [
        836,
        676
       ],
-      "alt": "Side view: a serve bounces twice on the other side and then rolls into the fence"
+      "alt": "Side view: the serve bounces past the opponent, bounces again and rolls into the fence"
      }
     },
     {
      "type": "claim",
-     "context": "Good serve. It bounces twice, then hits the fence.",
+     "context": "Your opponent misses. Then it rolls into the fence.",
      "text": "You win the point."
     },
     {
      "type": "verdict",
      "verdict": "FAIR",
-     "line": "Fence after the 2nd bounce:\n**your point**.",
+     "line": "**Your point** – the miss\ncomes first.",
      "source": "FIP rules · Rule 7"
     }
    ],
-   "caption": "Padel serve rule: the fence after two bounces. ⛓️\n\nYour serve lands in, bounces twice and rolls into the fence. Fault – or your point? One detail decides.\n\nSend this to the partner who calls every fence ball a fault.\nFollow @fairorfault – your daily padel quiz.",
+   "caption": "Padel serve rule: when the fence comes too late. ⛓️\n\nYour opponent misses your serve, and the ball rolls into the fence. Fault – or your point?\n\nSend this to the partner who calls every fence ball a fault.\nFollow @fairorfault – your daily padel quiz.",
    "hashtags": [
     "padel",
     "padelrules",

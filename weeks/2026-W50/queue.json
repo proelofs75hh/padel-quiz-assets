@@ -19,7 +19,7 @@
    ],
    "caption": "Padel racket core: what's really inside? 🔬\n\nPadel rackets are hollow inside. Fair or fault?\n\nSend it to the friend who knocks on his racket like a door.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelgear #padelracket #padelquiz",
    "rev": "53f52c7cc3",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -42,7 +42,7 @@
    ],
    "caption": "Padel volley rule: the ball that hits a player. 💥\n\nYour volley hits the opponent's arm before it bounces. Replay – or is it decided?\n\nSend this to the partner who always stands too close to the net.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "ed19abd239",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -61,7 +61,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-07-reel.cover.jpg",
    "caption": "UK padel courts: how hard is it to book at peak time? 📅\n\nGuess the number before it stops – then send it to the friend who books courts at midnight.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padeluk #padelclub",
    "rev": "cb150119e9",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -84,9 +84,9 @@
     "weeks/2026-W50/2026-12-08-am-4.jpg"
    ],
    "caption": "Padel rule: a ball rolls in from the next court. 🎾➡️\n\nMid-rally, a stray ball rolls onto your side. Play on – or replay the point?\n\nSend it to your Saturday group – it happens every week.\n\nPhoto: erjola qerimi / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
-   "rev": "08e2bae08e",
+   "rev": "81e31554ad",
    "status": "pending",
-   "note": "",
+   "note": "Bild ändern",
    "published": null,
    "error": ""
   },
@@ -109,7 +109,7 @@
    ],
    "caption": "Padel pro move: the slide at the net. 🦶\n\nThe pro lunges for a short ball and his foot slides under the net onto their side. Does the rally go on?\n\nSend it to the partner who always ends up on the net.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "cf19261662",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -128,7 +128,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-08-reel.cover.jpg",
    "caption": "Padel court fence: how big can the holes be? 🕸️\n\nWatch and make your call – then send it to the friend whose ball always gets stuck in the fence.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelgear #padelquiz",
    "rev": "07cf022062",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -152,7 +152,7 @@
    ],
    "caption": "Padel club business: why some clubs earn so much more. 💶\n\nTwo clubs, same number of courts. How much more does the top club earn per court? Guess, then swipe.\n\nSend it to the friend who dreams of opening a padel club.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelbusiness #padelclub",
    "rev": "db2286a625",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -163,9 +163,9 @@
    "slot": "2026-12-09T17:30:00",
    "series": "settle",
    "pillar": "rules",
-   "difficulty": "tricky",
-   "claim": "Your serve lands in the box, bounces twice, then rolls into the fence. You win the point.",
-   "question": "Can your serve hit the fence after two bounces?",
+   "difficulty": "medium",
+   "claim": "Your serve lands in. Your opponent misses it, then it rolls into the fence. You win the point.",
+   "question": "Can a serve that hits the fence still win?",
    "verdict": "FAIR",
    "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7: service fault only if the ball 'toca la malla metálica que delimita el campo antes del segundo bote' – after the second bounce the receiver has missed it and the server wins the point (Rule 13.1.c)",
    "images": [
@@ -173,10 +173,10 @@
     "weeks/2026-W50/2026-12-09-pm-2.jpg",
     "weeks/2026-W50/2026-12-09-pm-3.jpg"
    ],
-   "caption": "Padel serve rule: the fence after two bounces. ⛓️\n\nYour serve lands in, bounces twice and rolls into the fence. Fault – or your point? One detail decides.\n\nSend this to the partner who calls every fence ball a fault.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
-   "rev": "ff9f076fd3",
+   "caption": "Padel serve rule: when the fence comes too late. ⛓️\n\nYour opponent misses your serve, and the ball rolls into the fence. Fault – or your point?\n\nSend this to the partner who calls every fence ball a fault.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelserve #padelquiz",
+   "rev": "71d4e01e1e",
    "status": "pending",
-   "note": "",
+   "note": "Kompliziert",
    "published": null,
    "error": ""
   },
@@ -194,7 +194,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-09-reel.cover.jpg",
    "caption": "Padel time rule: how long can you treat an injury? 🩹\n\nWatch and make your call – then send it to the partner who always pulls something in the third set.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "cb983a132d",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -218,7 +218,7 @@
    ],
    "caption": "Padel golden point rule: who chooses the side? 🥇\n\n40–40, golden point. Server's choice – or receivers' choice?\n\nSend it to the pair who argue about this every single match.\n\nPhoto: Vincenzo Morelli / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "0493ca46da",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -241,7 +241,7 @@
    ],
    "caption": "Padel court doors: how big can the opening be? 🚪\n\nOne side door can be 2.2 m wide. Fair or fault?\n\nSend it to the friend who always runs out the door for the ball.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelrules #padelquiz",
    "rev": "fc3467c2c9",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -260,7 +260,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-10-reel.cover.jpg",
    "caption": "Padel economy: what does every euro spent on padel bring? 💶\n\nGuess the number before it stops – then send it to the friend who says padel is just a hobby.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelquiz #padelbusiness #padelworld",
    "rev": "02c2712d09",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -283,7 +283,7 @@
    ],
    "caption": "Padel court orientation: does the direction matter? 🧭\n\nOutdoor courts should run north to south. Fair or fault?\n\nSend it to the friend who always gets the sun in his eyes.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelquiz #padellife",
    "rev": "99d6908f8e",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -307,7 +307,7 @@
    ],
    "caption": "Padel rule: the smash out the door. 🚪💨\n\nTheir smash bounces on your side and flies out the door – and your club has no space outside. Whose point?\n\nSend it to the friend who always wants to run out after it.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "c5929ea243",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -326,7 +326,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-11-reel.cover.jpg",
    "caption": "Padel match rule: how late can you be? ⏰\n\nWatch and make your call – then send it to the partner who is always 'five minutes away'.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padellife",
    "rev": "a3a501d8ee",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -350,7 +350,7 @@
    ],
    "caption": "Padel pro move: two rackets, one ball. ⚔️\n\nBoth pros go for the ball down the middle. Only one actually hits it. Point lost – or play on?\n\nSend this to your partner – you know the 'mine!' moment.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "eda1244406",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -373,7 +373,7 @@
    ],
    "caption": "Padel racket rules: smart rackets? 📲\n\nA racket can have a chip that gives you tips during the match. Fair or fault?\n\nSend it to the gadget fan in your group.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelracket #padelrules #padelgear",
    "rev": "911aad3362",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -392,7 +392,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-12-reel.cover.jpg",
    "caption": "Padel racket rules: can your racket shine like a mirror? ✨\n\nWatch and make your call – then send it to the friend with the flashiest racket in the club.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelracket #padelgear #padelquiz",
    "rev": "04373278e7",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -416,7 +416,7 @@
    ],
    "caption": "Padel gear market: how fast is it growing? 📈\n\nRackets, balls, bags – how much has padel gear grown each year since 2019? Guess, then swipe.\n\nSend it to the friend who buys a new racket every season.\n\nPhoto: Oskar Hagberg / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelgear #padelbusiness #padelquiz",
    "rev": "3baa4790bc",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -439,7 +439,7 @@
    ],
    "caption": "Por cuatro in padel: the smash that leaves the court. 🚀\n\nIts main goal is to push the opponents back. Fair or fault?\n\nSend it to the partner who tries this on every lob.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padeltips #padelquiz #padellife",
    "rev": "7cfe7447c9",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
@@ -458,7 +458,7 @@
    "cover": "weeks/2026-W50/reels/2026-12-13-reel.cover.jpg",
    "caption": "Padel rule: warming up again after a break. 🌧️\n\nWatch and make your call – then send it to the friend who plays outdoors in every weather.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "c87543f56e",
-   "status": "pending",
+   "status": "approved",
    "note": "",
    "published": null,
    "error": ""
