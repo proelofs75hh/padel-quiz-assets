@@ -253,10 +253,14 @@
    ],
    "caption": "Padel court doors: how big can the opening be? 🚪\n\nOne side door can be 2.2 m wide. Fair or fault?\n\nSend it to the friend who always runs out the door for the ball.\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelcourt #padelrules #padelquiz",
    "rev": "fc3467c2c9",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18133562398847732",
+    "permalink": "https://www.instagram.com/p/DgxlwXBiY2H/",
+    "at": "2026-12-10T17:32:07+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
