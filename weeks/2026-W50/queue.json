@@ -332,10 +332,14 @@
    ],
    "caption": "Padel rule: the smash out the door. 🚪💨\n\nTheir smash bounces on your side and flies out the door – and your club has no space outside. Whose point?\n\nSend it to the friend who always wants to run out after it.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.\n\n#padel #padelrules #padelquiz #padeltips",
    "rev": "c5929ea243",
-   "status": "approved",
+   "status": "published",
    "note": "",
-   "published": null,
-   "error": "POST 17841415471891360/media -> HTTP 400 9004/2207052: Only photo or video can be accepted as media type.",
+   "published": {
+    "media_id": "18145344280537930",
+    "permalink": "https://www.instagram.com/p/Dg0KlQ2jfLA/",
+    "at": "2026-12-11T17:32:34+01:00"
+   },
+   "error": "",
    "attempts": 1
   },
   {
