@@ -1,0 +1,205 @@
+{
+ "reels": [
+  {
+   "id": "2026-12-14-reel",
+   "slot": "2026-12-14T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.uae-courts",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC, May 2026; via padeladdict.com): 'the Emirates have surpassed 800' courts. Gegencheck FIP World Padel Report 2026: keine UAE-Zahl – kein Widerspruch; UAE Padel Association (Jan 2026): 'over 900 courts operational in Dubai alone'",
+   "caption": "Padel in the UAE: how many courts? 🏜️\n\nGuess the number before it stops – then send it to the friend who plays padel on every Dubai trip.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padeluae",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "The UAE has more than 500 padel courts.",
+    "verdict": "FAIR",
+    "pill": "800+",
+    "line": "The UAE: **more than 800**\npadel courts.",
+    "number": 800,
+    "decimals": 0,
+    "marker": 500,
+    "unit": "padel courts in the UAE",
+    "marker_label": "claim",
+    "source": "Global Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-15-reel",
+   "slot": "2026-12-15T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.padel-vs-tennis-ball-size",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), La pelota: 'Su diámetro debe medir entre 6,35 y 6,77 cm'; The Padel School – Are padel balls smaller than tennis balls: tennis balls 6.54–6.86 cm, padel balls smaller; ITF Rules of Tennis Appendix I (ball diameter 6.54–6.86 cm, standard ball)",
+   "caption": "Padel ball vs tennis ball: which one is bigger? 🎾\n\nWatch and make your call – then send it to the tennis friend who 'borrowed' your padel balls.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "compare",
+    "label": "Gear",
+    "claim": "A padel ball is bigger than a tennis ball.",
+    "verdict": "FAULT",
+    "pill": "Slightly smaller",
+    "cols": [
+     "Padel",
+     "Tennis"
+    ],
+    "rows": [
+     [
+      "Min size\ncm",
+      "6.35",
+      "6.54",
+      false
+     ],
+     [
+      "Max size\ncm",
+      "6.77",
+      "6.86",
+      false
+     ]
+    ],
+    "line": "Padel balls are **slightly smaller**:\nmax 6.77 vs 6.86 cm.",
+    "source": "FIP rules · ITF rules"
+   }
+  },
+  {
+   "id": "2026-12-16-reel",
+   "slot": "2026-12-16T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.tiebreak-to-seven",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 1 (tie-break): 'El \"tie-break\" lo ganará el primero que llegue a 7 puntos, siempre y cuando lo haga con 2 de ventaja'",
+   "caption": "Padel tie-break rule: how many points to win? 🔢\n\nWatch and make your call – then send it to the partner who always loses count in the tie-break.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "A tie-break is won at 7 points, 2 clear.",
+    "verdict": "FAIR",
+    "pill": "7 points",
+    "line": "First to **7 points**,\nwith a 2-point lead.",
+    "source": "FIP rules · Rule 1"
+   }
+  },
+  {
+   "id": "2026-12-17-reel",
+   "slot": "2026-12-17T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.net-cable-diameter",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – Red: net 'suspendida por un cable metálico de diámetro máximo 0,01 metros'; height 'de 0,88 metros en su centro, elevándose en sus extremos hasta un máximo de 0,92 metros'",
+   "caption": "Padel net rules: how thick is the cable? 🪢\n\nWatch and make your call – then send it to the friend who always hits the net tape.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "The net cable can be up to 1 cm thick.",
+    "verdict": "FAIR",
+    "pill": "Max 1 cm",
+    "line": "Net cable: max **1 cm**\nthick.",
+    "source": "FIP rules · Court",
+    "rows": [
+     [
+      "Net (middle)",
+      "0.88 m",
+      true
+     ],
+     [
+      "Cable",
+      "max 1 cm",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-reel",
+   "slot": "2026-12-18T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.indonesia-new-courts-2025",
+   "fact_source": "Global Padel Report 2026 (Playtomic + Strategy&/PwC; press release padel-22.prowly.com): Indonesia 'approximately 800 courts in 2025' ('nearly 800'). Gegencheck FIP World Padel Report 2026: 2,534 courts in total (keine Zahl für 2025) – kein Widerspruch; GoodStats (4.3.2026, Growell data): 240 courts (2024) → 947 (2025), +707",
+   "caption": "Padel in Indonesia: how many new courts in one year? 🌴\n\nGuess the number before it stops – then send it to the friend who wants to play padel in Bali.\n\nSource: Global Padel Report 2026 (Playtomic)\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelindonesia",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Indonesia built more than 700 padel courts in 2025.",
+    "verdict": "FAIR",
+    "pill": "About 800",
+    "line": "About **800** new courts\nin one year.",
+    "number": 800,
+    "decimals": 0,
+    "marker": 700,
+    "unit": "new padel courts in Indonesia in 2025",
+    "marker_label": "claim",
+    "source": "Global Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-19-reel",
+   "slot": "2026-12-19T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.serve-out-the-door",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7.1.f: serve fault if the ball bounces in the receiving box and 'sale directamente por la puerta en una pista sin zona de seguridad y juego exterior'",
+   "caption": "Padel serve rule: straight out the door. 🚪\n\nWatch and make your call – then send it to the partner with the wildest serve in your group.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "No outside zone: a serve straight out the door is good.",
+    "verdict": "FAULT",
+    "pill": "Fault",
+    "line": "Straight out the door,\nno outside zone: **fault**.",
+    "source": "FIP rules · Rule 7"
+   }
+  },
+  {
+   "id": "2026-12-20-reel",
+   "slot": "2026-12-20T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.serve-foot-centre-extension",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 6.3: the server must not touch with the feet the service line or the imaginary extension of the centre line ('prolongación imaginaria de la línea central de saque'); Rule 7.1.a: breaking Rule 6 is a serve fault",
+   "caption": "Padel serve rule: where can your feet be? 👟\n\nWatch and make your call – then send it to the server who always creeps to the middle.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "Serving, your foot may touch the centre line's extension.",
+    "verdict": "FAULT",
+    "pill": "Fault",
+    "line": "Feet off the service line –\nand its **centre extension**.",
+    "source": "FIP rules · Rule 6"
+   }
+  }
+ ]
+}

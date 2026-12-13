@@ -1,0 +1,750 @@
+{
+ "week": "2026-W51",
+ "note": "Built by the Sunday run 13 Dec 2026 – 3 posts a day (14 carousels + 7 reels)",
+ "timezone": "Europe/Berlin",
+ "posts": [
+  {
+   "id": "2026-12-14-am",
+   "slot": "2026-12-14T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.serve-on-centre-line",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7.1.c: serve fault if the ball 'bota fuera del recuadro de recepción de saque, que incluye las líneas que lo delimitan' – lines belong to the box",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your serve lands on the centre line?",
+     "claim": "Your serve lands right on the centre line. It's a good serve."
+    },
+    {
+     "type": "scene",
+     "text": "Your serve lands right on the centre line.",
+     "scene": {
+      "view": "top",
+      "box": [
+       252,
+       117
+      ],
+      "path": [
+       [
+        560,
+        670
+       ],
+       [
+        452,
+        240
+       ]
+      ],
+      "ball": [
+       452,
+       240
+      ],
+      "alt": "Court from above: the serve lands exactly on the centre line of the service box"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "It's a good serve."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Lines are part of the box:\n**good serve**.",
+     "source": "FIP rules · Rule 7"
+    }
+   ],
+   "caption": "Padel serve rule: the ball on the centre line. 🎯\n\nYour serve lands right on the centre line. Good serve – or fault?\n\nSend this to the receiver who always calls 'out' a bit too fast.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-14-pm",
+   "slot": "2026-12-14T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.diamond-sweet-spot",
+   "difficulty": "medium",
+   "fact_source": "HEAD – How to choose a padel racquet: diamond 'the sweetspot is smaller and is nearer the tip of the hitting surface, rather than in the center'; Tennis Warehouse – How to choose a padel racket: diamond 'With a limited sweetspot closer to the top'. Markenneutral formuliert.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Where is the sweet spot on a diamond racket?",
+     "claim": "On diamond rackets, the sweet spot sits higher up.",
+     "cover": "zoom"
+    },
+    {
+     "type": "claim",
+     "text": "On diamond rackets, the sweet spot sits higher up."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Higher, **near the tip** –\nmore power, less control.",
+     "source": "HEAD · Tennis Warehouse"
+    }
+   ],
+   "caption": "Padel racket shapes: where is the sweet spot? 💎\n\nOn diamond rackets, the sweet spot sits higher up. Fair or fault?\n\nSend it to the friend who bought a diamond racket for the looks.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-15-am",
+   "slot": "2026-12-15T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.spain-courts",
+   "difficulty": "easy",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padel-magazine.co.uk 15.10.2026 + padeladdict.com): Spain '17,730' courts and 4,705 clubs ('más de 17.700 pistas'), courts 'increased by only about 3%'. Gegencheck Global Padel Report 2026 (Playtomic/PwC): Spain 'remains the country with the most courts on the planet' (keine Zahl) – kein Widerspruch; FIP 2025: 17,300 courts",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How many padel courts does Spain have?",
+     "claim": "Spain has more than 17,000 padel courts.",
+     "cover": "photo",
+     "photo": "9xnEuPb8A3k",
+     "photo_focus": [
+      0.55,
+      0.55
+     ],
+     "photo_zoom": 1.5,
+     "photo_place": "right"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "15,000",
+      "17,000",
+      "20,000"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "17,730",
+     "text": "padel courts in Spain – no. 1 in the world.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "But in one year, courts grew only:",
+     "big": "+3%",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel courts in Spain: how many are there? 🇪🇸\n\nThe home of padel – how many courts? Guess, then swipe.\n\nSend it to the friend who plans every holiday around padel.\n\nPhoto: Paul Swart / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelspain",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-15-pm",
+   "slot": "2026-12-15T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.shot-hits-own-body",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.j: point lost 'Si después de golpear la pelota uno de los miembros de la pareja … la pelota toca al propio jugador, a su compañero o a cualquier objeto que lleven consigo'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your shot hits your own leg?",
+     "claim": "Your shot touches your own leg, then flies over the net. The rally goes on.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 600,
+      "figures": [
+       {
+        "x": 300,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M380 470 Q 360 560, 330 610 Q 560 220, 800 520"
+      ],
+      "ball": [
+       800,
+       520
+      ],
+      "alt": "Side view: the ball comes off the racket, touches the player's own leg and then flies over the net"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Your shot touches your own leg, then flies over the net.",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "It touched you first:\n**you lose the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: when your shot hits your own leg. 🦵\n\nThe ball clips your leg, then still flies over the net. Lucky – or lost?\n\nSend this to the partner who swears 'it didn't touch me'.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-16-am",
+   "slot": "2026-12-16T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.play-off-own-back-glass",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 12.3: after bouncing on the correct side, a ball that hits court elements 'permanecerá en juego y deberá ser devuelta antes de que bote en el suelo por segunda vez'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro let the lob hit his back glass?",
+     "claim": "Their lob bounces, then hits his back glass. He can still smash it back.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "glass": [
+       [
+        0,
+        300
+       ]
+      ],
+      "net": 860,
+      "figures": [
+       {
+        "x": 430,
+        "y": 528,
+        "pose": "smash"
+       }
+      ],
+      "path": [
+       "M890 120 Q 380 -160, 190 700 Q 120 560, 44 440 Q 260 270, 492 236"
+      ],
+      "ball": [
+       492,
+       236
+      ],
+      "alt": "Side view: a lob bounces, hits the back glass and comes out; the player meets it overhead"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Their lob bounces, then hits his back glass.",
+     "text": "He can still smash it back."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Glass after the bounce:\n**still in play**.",
+     "source": "FIP rules · Rule 12"
+    }
+   ],
+   "caption": "Padel lob defence: let it hit the back glass? 🧱\n\nThe pros wait for the lob to come off the glass – then hit it hard. Allowed?\n\nSend it to the partner who panics at every lob.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-16-pm",
+   "slot": "2026-12-16T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.rulo",
+   "difficulty": "medium",
+   "fact_source": "Padel Addict – Cómo utilizar la reja a su favor: rulo 'consiste en ejecutar un smash muy cerrado y entrecruzado' that thanks to the spin 'le permitirá golpear la rejilla', aim: 'desplazar a tu adversario dándole una trayectoria imprevisible'; Padel.FYI – Rulo: 'a soft overhead shot targeting the side fence or the side glass' ('From the Spanish for roll, or curl'); Minter Dial (2026): 'brush the ball into the side netting on the diagonal'",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Rulo",
+     "say": "[ROO-lo] · “roll”",
+     "q": "What is the main goal of a rulo?",
+     "claim": "Its main goal is to slow the game down.",
+     "scene": {
+      "view": "side",
+      "net": 300,
+      "figures": [
+       {
+        "x": 380,
+        "y": 528,
+        "pose": "smash"
+       }
+      ],
+      "path": [
+       "M880 260 Q 640 40, 440 230"
+      ],
+      "ball": [
+       440,
+       230
+      ],
+      "alt": "Side view: a player near the net meets a high ball above his head"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to slow the game down."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal: spin the ball\n**into the side fence**.",
+     "desc": "A topspin smash, angled so the fence bounce is hard to read.",
+     "source": "Padel Addict · Padel.FYI"
+    }
+   ],
+   "caption": "Rulo in padel: the smash with a curl. 🌀\n\nIts main goal is to slow the game down. Fair or fault?\n\nSend it to the friend whose smashes always end in the fence.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padelquiz",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-17-am",
+   "slot": "2026-12-17T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.serve-back-glass-then-fence",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 7.1.e: serve fault if 'La pelota bota en el recuadro de recepción de saque contrario y toca la malla metálica que delimita el campo antes del segundo bote'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Is every serve off the back glass good?",
+     "claim": "Your serve bounces in the box, hits the back glass, then the side fence. It's a good serve.",
+     "cover": "photo",
+     "photo": "G9Gw1_vFHbo",
+     "photo_focus": [
+      0.78,
+      0.45
+     ],
+     "photo_zoom": 1.8,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "Your serve bounces in, hits the back glass, then the side fence.",
+     "scene": {
+      "view": "top",
+      "box": [
+       252,
+       117
+      ],
+      "path": [
+       [
+        560,
+        670
+       ],
+       [
+        340,
+        210
+       ],
+       [
+        316,
+        22
+       ],
+       [
+        258,
+        300
+       ]
+      ],
+      "ball": [
+       262,
+       300
+      ],
+      "alt": "Court from above: the serve bounces in the box, hits the back glass and then the side fence"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "It's a good serve."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Fence before the 2nd bounce:\n**fault**.",
+     "source": "FIP rules · Rule 7"
+    }
+   ],
+   "caption": "Padel serve rule: back glass, then the fence. 🤔\n\nYour serve bounces in, hits the back glass – and then the side fence. Still good?\n\nSend this to the server in your group who loves the glass.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-17-pm",
+   "slot": "2026-12-17T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.typical-racket-weight",
+   "difficulty": "easy",
+   "fact_source": "LTA Padel – Padel rackets guide: 'Rackets usually weigh between 340-390g'; HEAD – How to choose a padel racquet: 340–360 g (beginners/intermediate), 360–375 g (advanced); Tennis Warehouse: 'Most padel rackets for adult players weigh between 350g and 380g'. FIP rules set no weight limit.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How heavy is a typical padel racket?",
+     "claim": "Most padel rackets weigh over 450 g.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "Most padel rackets weigh over 450 g."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Most weigh **340–390 g**.\nThe rules set no limit.",
+     "source": "LTA Padel · HEAD"
+    }
+   ],
+   "caption": "Padel racket weight: how heavy is normal? ⚖️\n\nMost padel rackets weigh over 450 g. Fair or fault?\n\nSend it to the friend who blames his heavy racket for every lost set.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-18-am",
+   "slot": "2026-12-18T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.hit-with-foot-outside",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.p: point lost if the player hits the ball inside the court with one or both feet or any part of the body outside the court ('Si el jugador que golpea la pelota dentro de la pista lo hace con uno o los dos pies o cualquier parte de su cuerpo fuera'), unless outside play is authorised (Rule 16)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro hit it with one foot outside?",
+     "figure": "run",
+     "claim": "No outside play here. His foot is out the door as he hits. The shot counts."
+    },
+    {
+     "type": "scene",
+     "text": "No outside play here. His foot is out the door as he hits.",
+     "scene": {
+      "view": "top",
+      "path": [
+       [
+        430,
+        150
+       ],
+       [
+        560,
+        470
+       ],
+       [
+        630,
+        520
+       ]
+      ],
+      "ball": [
+       630,
+       520
+      ],
+      "marks": [
+       [
+        676,
+        540
+       ]
+      ],
+      "alt": "Court from above: the player hits the ball at the side door with one foot outside the court"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The shot counts."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Body outside the court:\n**point lost**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule at the door: one foot outside. 🚪\n\nThe court has no space outside. He reaches the ball with one foot out the door. Does it count?\n\nSend it to the partner who loves running through the door.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-18-pm",
+   "slot": "2026-12-18T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.direct-opponent-side-glass",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.g: point lost if the return, directly or after the own walls, 'golpee cualquiera de las paredes del campo contrario, la malla metálica' before bouncing on the opponents' court",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can your shot hit their side glass first?",
+     "claim": "Your shot flies over the net and hits their side glass first. The rally goes on.",
+     "cover": "photo",
+     "photo": "M2x3A8Q4JbY",
+     "photo_focus": [
+      0.25,
+      0.62
+     ],
+     "photo_zoom": 1.7,
+     "photo_place": "right"
+    },
+    {
+     "type": "scene",
+     "text": "Your shot flies over the net and hits their side glass first.",
+     "scene": {
+      "view": "top",
+      "path": [
+       [
+        420,
+        600
+       ],
+       [
+        630,
+        110
+       ]
+      ],
+      "ball": [
+       630,
+       110
+      ],
+      "alt": "Court from above: the shot crosses the net and hits the opponents' side glass without bouncing"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Their wall before the bounce:\n**you lose the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel wall rule: their side glass, no bounce. 🪟\n\nYour shot crosses the net and hits their side glass before it bounces. Play on?\n\nSend this to the partner who aims for the glass every time.\n\nPhoto: Tomasz Krawczyk / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-19-am",
+   "slot": "2026-12-19T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.usa-courts",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): USA 'supera las 1.000 pistas tras crecer un 50% en un solo año'. Gegencheck Global Padel Report 2026 (Playtomic/PwC, via clubandresortbusiness.com): 'The U.S. added 250 new padel clubs and 330 new courts in 2025' (keine Gesamtzahl) – kein Widerspruch; padelbrowser.com (24.10.2026): 1,305 open courts",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How many padel courts does the USA have?",
+     "claim": "The USA has more than 1,000 padel courts.",
+     "cover": "digits",
+     "digits": "?,???"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "800",
+      "1,000",
+      "1,200"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "1,000+",
+     "text": "padel courts in the USA.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Growth in just one year:",
+     "big": "+50%",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel in the USA: how many courts are there? 🇺🇸\n\nTennis country is catching padel fever. How many courts? Guess, then swipe.\n\nSend it to your friend in the States who still plays pickleball.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelusa",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-19-pm",
+   "slot": "2026-12-19T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.side-glass-steps",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – Laterales: option 1 'de 3 metros de altura por 2 metros de longitud el primer paño' + 'de 2 metros de altura por 2 metros de longitud el segundo paño'; option 2 'de 3 metros de altura por 4 metros de longitud, sin escalón'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How high is the side glass on a court?",
+     "claim": "The side glass can be 3 m high for all 4 m.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "The side glass can be 3 m high for all 4 m."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "**3 m × 4 m** is allowed –\nor 3 m, then a 2 m step.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court side walls: how high is the glass? 🪟\n\nThe side glass can be 3 m high along all 4 metres. Fair or fault?\n\nSend it to the friend who knows every court in town.\n\nEver seen both versions in your club?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelcourt",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-20-am",
+   "slot": "2026-12-20T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.racket-vs-tennis-length",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), La pala: 'El largo del total de la pala, cabeza más puño, no podrá exceder de 45,5 centímetros'; ITF Rules of Tennis, Appendix 'The Racket': 'The frame of the racket shall not exceed 29 inches (73.66 cm) in overall length, including the handle' (ITF Racket product conformity PDF)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Is a padel racket as long as a tennis racket?",
+     "claim": "A padel racket can be as long as a tennis racket.",
+     "cover": "drawing",
+     "drawing": "dims",
+     "labels": {
+      "length": "?<br>cm",
+      "width": ""
+     },
+     "racket": "round"
+    },
+    {
+     "type": "claim",
+     "text": "A padel racket can be as long as a tennis racket."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Padel: max **45.5 cm**.\nTennis: up to 73.7 cm.",
+     "source": "FIP rules · ITF rules"
+    }
+   ],
+   "caption": "Padel vs tennis racket: how long can they be? 📏\n\nA padel racket can be as long as a tennis racket. Fair or fault?\n\nSend it to the tennis player who just switched to padel.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-20-pm",
+   "slot": "2026-12-20T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.bounce-fence-then-back-glass",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 12.3: after bouncing on the correct side, a ball that hits court elements (walls, fence) 'permanecerá en juego y deberá ser devuelta antes de que bote en el suelo por segunda vez'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Is a ball off fence and glass still in?",
+     "claim": "Your shot bounces on their side, hits the side fence, then the back glass. They can still return it.",
+     "cover": "photo",
+     "photo": "qBXveRormj0",
+     "photo_focus": [
+      0.8,
+      0.55
+     ],
+     "photo_zoom": 1.6,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "Your shot bounces, hits their side fence, then their back glass.",
+     "scene": {
+      "view": "top",
+      "path": [
+       [
+        450,
+        600
+       ],
+       [
+        410,
+        250
+       ],
+       [
+        258,
+        200
+       ],
+       [
+        330,
+        22
+       ]
+      ],
+      "ball": [
+       334,
+       30
+      ],
+      "alt": "Court from above: the ball bounces on the far side, hits the side fence and then the back glass"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "They can still return it."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "After the bounce, fence\nand glass are **in play**.",
+     "source": "FIP rules · Rule 12"
+    }
+   ],
+   "caption": "Padel rally rule: fence, then glass. 🔁\n\nYour shot bounces, hits their side fence, then their back glass. Point over – or play on?\n\nSend it to your Saturday group before the next argument.\n\nPhoto: erjola qerimi / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  }
+ ]
+}
