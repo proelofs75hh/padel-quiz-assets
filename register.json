@@ -1814,6 +1814,195 @@
    "claim": "After a 10-minute break, you get 3 minutes to warm up.",
    "verdict": "FAULT",
    "format": "reel"
+  },
+  {
+   "id": "2026-12-14-am",
+   "date": "2026-12-14",
+   "pillar": "rules",
+   "topic_key": "rule.serve-on-centre-line",
+   "claim": "Your serve lands right on the centre line. It's a good serve.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-14-pm",
+   "date": "2026-12-14",
+   "pillar": "gear",
+   "topic_key": "gear.diamond-sweet-spot",
+   "claim": "On diamond rackets, the sweet spot sits higher up.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-15-am",
+   "date": "2026-12-15",
+   "pillar": "market",
+   "topic_key": "market.spain-courts",
+   "claim": "Spain has more than 17,000 padel courts.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-15-pm",
+   "date": "2026-12-15",
+   "pillar": "rules",
+   "topic_key": "rule.shot-hits-own-body",
+   "claim": "Your shot touches your own leg, then flies over the net. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-16-am",
+   "date": "2026-12-16",
+   "pillar": "pros",
+   "topic_key": "pros.play-off-own-back-glass",
+   "claim": "Their lob bounces, then hits his back glass. He can still smash it back.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-16-pm",
+   "date": "2026-12-16",
+   "pillar": "lingo",
+   "topic_key": "lingo.rulo",
+   "claim": "Its main goal is to slow the game down.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-17-am",
+   "date": "2026-12-17",
+   "pillar": "rules",
+   "topic_key": "rule.serve-back-glass-then-fence",
+   "claim": "Your serve bounces in the box, hits the back glass, then the side fence. It's a good serve.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-17-pm",
+   "date": "2026-12-17",
+   "pillar": "gear",
+   "topic_key": "gear.typical-racket-weight",
+   "claim": "Most padel rackets weigh over 450 g.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-18-am",
+   "date": "2026-12-18",
+   "pillar": "pros",
+   "topic_key": "pros.hit-with-foot-outside",
+   "claim": "No outside play here. His foot is out the door as he hits. The shot counts.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-18-pm",
+   "date": "2026-12-18",
+   "pillar": "rules",
+   "topic_key": "rule.direct-opponent-side-glass",
+   "claim": "Your shot flies over the net and hits their side glass first. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-19-am",
+   "date": "2026-12-19",
+   "pillar": "market",
+   "topic_key": "market.usa-courts",
+   "claim": "The USA has more than 1,000 padel courts.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-19-pm",
+   "date": "2026-12-19",
+   "pillar": "gear",
+   "topic_key": "gear.side-glass-steps",
+   "claim": "The side glass can be 3 m high for all 4 m.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-20-am",
+   "date": "2026-12-20",
+   "pillar": "gear",
+   "topic_key": "gear.racket-vs-tennis-length",
+   "claim": "A padel racket can be as long as a tennis racket.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-20-pm",
+   "date": "2026-12-20",
+   "pillar": "rules",
+   "topic_key": "rule.bounce-fence-then-back-glass",
+   "claim": "Your shot bounces on their side, hits the side fence, then the back glass. They can still return it.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-14-reel",
+   "date": "2026-12-14",
+   "pillar": "market",
+   "topic_key": "market.uae-courts",
+   "claim": "The UAE has more than 500 padel courts.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-15-reel",
+   "date": "2026-12-15",
+   "pillar": "gear",
+   "topic_key": "gear.padel-vs-tennis-ball-size",
+   "claim": "A padel ball is bigger than a tennis ball.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-16-reel",
+   "date": "2026-12-16",
+   "pillar": "rules",
+   "topic_key": "rule.tiebreak-to-seven",
+   "claim": "A tie-break is won at 7 points, 2 clear.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-17-reel",
+   "date": "2026-12-17",
+   "pillar": "gear",
+   "topic_key": "gear.net-cable-diameter",
+   "claim": "The net cable can be up to 1 cm thick.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-18-reel",
+   "date": "2026-12-18",
+   "pillar": "market",
+   "topic_key": "market.indonesia-new-courts-2025",
+   "claim": "Indonesia built more than 700 padel courts in 2025.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-19-reel",
+   "date": "2026-12-19",
+   "pillar": "rules",
+   "topic_key": "rule.serve-out-the-door",
+   "claim": "No outside zone: a serve straight out the door is good.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-20-reel",
+   "date": "2026-12-20",
+   "pillar": "rules",
+   "topic_key": "rule.serve-foot-centre-extension",
+   "claim": "Serving, your foot may touch the centre line's extension.",
+   "verdict": "FAULT",
+   "format": "reel"
   }
  ]
 }
