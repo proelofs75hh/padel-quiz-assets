@@ -1,0 +1,735 @@
+{
+ "week": "2026-W52",
+ "note": "Built by the Sunday run 20 Dec 2026 – 3 posts a day (14 carousels + 7 reels)",
+ "timezone": "Europe/Berlin",
+ "posts": [
+  {
+   "id": "2026-12-21-am",
+   "slot": "2026-12-21T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.super-tiebreak-ten-nine",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 1 (alternative scoring c, super tie-break): 'La pareja que obtenga diez puntos ganará el super tie-break y el partido' … 'siempre que lo haga con un margen mínimo de 2 puntos'; 'Este super tie-break decisivo sustituye al último set.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a super tie-break end at 10–9?",
+     "claim": "Super tie-break, the score is 10–9. The team with 10 wins the match.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "context": "Super tie-break. The score is 10–9.",
+     "text": "The team with 10 wins the match."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "You need **2 clear points**:\n10–9 plays on.",
+     "source": "FIP rules · Rule 1"
+    }
+   ],
+   "caption": "Padel super tie-break rule: is 10 points enough? 🔟\n\nSuper tie-break, 10–9. Match over – or not yet?\n\nSend this to the friend who already shook hands at 10–9.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-21-pm",
+   "slot": "2026-12-21T17:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.countries-100-courts",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): '59 de ellos superan las 100 pistas, cuando hace un año eran 47' (padel in 191 countries and territories, FIP press release padelfip.com). Gegencheck Global Padel Report 2026 (Playtomic/PwC; press release padel-22.prowly.com): keine Länderzahl (Playtomic in 66+ Ländern) – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How many countries have 100+ padel courts?",
+     "claim": "More than 50 countries have over 100 padel courts.",
+     "cover": "digits",
+     "digits": "??"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "45",
+      "52",
+      "59"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "59",
+     "text": "countries now have more than 100 padel courts.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Just one year earlier, it was:",
+     "big": "47",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel around the world: how many countries have 100+ courts? 🌍\n\nGuess first, then swipe.\n\nSend it to the friend who packs a padel racket for every trip.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-22-am",
+   "slot": "2026-12-22T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.ball-cold-bounce",
+   "difficulty": "easy",
+   "fact_source": "LTA Padel – Top five tips for playing padel in winter (Jan 2026): 'Padel balls lose their bounce and become less lively in the colder temperatures'; PadelPoint – Cold impact on padel ball bounce: in cold 'the air inside the ball compresses' and 'the rubber loses elasticity' → 'a lower and less lively bounce'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What does cold weather do to a padel ball?",
+     "claim": "In the cold, padel balls bounce lower.",
+     "cover": "photo",
+     "photo": "04bmJZLlMC8",
+     "photo_focus": [
+      0.5,
+      0.55
+     ],
+     "photo_zoom": 1.4,
+     "photo_place": "right"
+    },
+    {
+     "type": "claim",
+     "text": "In the cold, padel balls bounce lower."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Less pressure, stiffer rubber:\n**a lower bounce**.",
+     "source": "LTA Padel · PadelPoint"
+    }
+   ],
+   "caption": "Padel in winter: what happens to the ball? 🥶\n\nIn the cold, padel balls bounce lower. Fair or fault?\n\nSend it to your Sunday-morning outdoor group.\n\nPhoto: Filipp Romanovski / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-22-pm",
+   "slot": "2026-12-22T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.own-glass-net-their-glass",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.h: point lost if the ball, after hitting the player's own walls, 'pegue en la red o en sus postes y después, directamente en cualquiera de las paredes del campo contrario'; Rule 14.b: a good return must bounce in the opponents' court",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can your ball go glass, net, glass?",
+     "claim": "Your ball hits your back glass, the net, then their back glass. The rally goes on.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "glass": [
+       [
+        0,
+        260
+       ],
+       [
+        864,
+        260
+       ]
+      ],
+      "net": 452,
+      "figures": [
+       {
+        "x": 250,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       [
+        320,
+        470
+       ],
+       [
+        40,
+        330
+       ],
+       [
+        452,
+        566
+       ],
+       [
+        864,
+        380
+       ]
+      ],
+      "ball": [
+       864,
+       380
+      ],
+      "alt": "Side view: the ball goes back into the player's own back glass, clips the net tape and flies straight into the opponents' back glass"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Your ball hits your back glass, the net, then their back glass.",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "No bounce on their side:\n**you lose the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: back glass, net tape, back glass. 🪟\n\nThe ball never touches their floor. Still in play?\n\nSend this to the partner who calls every lucky net 'skill'.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-23-am",
+   "slot": "2026-12-23T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.star-point-2026",
+   "difficulty": "medium",
+   "fact_source": "FIP (Dec 2025) 'Between innovation and tradition: introducing the Star Point': 'The new mechanism is activated at the first deuce' – first advantage, second advantage, then 'A single decisive point'; applied in Premier Padel, CUPRA FIP Tour, FIP Promises from 2026. Red Bull – Premier Padel Finals preview (Finals 10–13 Dec 2026, Barcelona): 'The Star Point is a scoring rule that allows up to two advantage rounds at deuce before a single sudden-death point.' FIP Reglas 2026, Regla 1, Método 2. Stand 20.12.2026",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How do the pros play deuce in 2026?",
+     "claim": "Premier Padel 2026, the score is 40–40. One golden point decides the game.",
+     "figure": "swing"
+    },
+    {
+     "type": "claim",
+     "context": "Premier Padel 2026. The score is 40–40.",
+     "text": "One golden point decides the game."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "**Star Point**: up to 2 advantages,\nthen one deciding point.",
+     "source": "FIP · Red Bull (Dec 2026)"
+    }
+   ],
+   "caption": "Padel scoring 2026: how do the pros play deuce? ⭐\n\n40–40 on the pro tour. One golden point – or something new?\n\nSend it to your group that still argues about the golden point.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "premierpadel",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-23-pm",
+   "slot": "2026-12-23T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.saque",
+   "difficulty": "easy",
+   "fact_source": "LTA Padel – How to serve in padel: 'The most important thing about the padel serve is that it sets you up to try and get to the net' (use it tactically, not for aces); HEAD – How to serve in padel: 'even if you don't win the point immediately, it often puts you in control'; Babolat – Golpes de pádel: 'Un buen servicio no busca necesariamente la potencia, sino más bien la precisión y el efecto.'",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Saque",
+     "say": "[SAH-keh] · “serve”",
+     "q": "What is the main goal of a saque?",
+     "claim": "Its main goal is to hit an ace.",
+     "scene": {
+      "view": "side",
+      "net": 720,
+      "figures": [
+       {
+        "x": 300,
+        "y": 528,
+        "pose": "swing"
+       }
+      ],
+      "path": [
+       "M380 520 Q 560 380, 700 560"
+      ],
+      "ball": [
+       380,
+       520
+      ],
+      "alt": "Side view: a player about to serve underarm towards the net"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to hit an ace."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal:\n**get you to the net**.",
+     "desc": "An underarm serve: placement and spin beat raw power.",
+     "source": "LTA Padel · HEAD · Babolat"
+    }
+   ],
+   "caption": "Saque in padel: what is the serve really for? 🎾\n\nIts main goal is to hit an ace. Fair or fault?\n\nSend it to the friend who serves like it's Wimbledon.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padelquiz",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-24-am",
+   "slot": "2026-12-24T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.ball-through-fence-hole",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 15.a: the player wins the point if the ball, after bouncing in the opponents' court, 'se saliera de la pista por algún hueco o desperfecto de la red metálica' (or gets stuck in it)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if the ball escapes through the fence?",
+     "claim": "Your shot bounces, then flies through a hole in their fence. You win the point.",
+     "cover": "photo",
+     "photo": "p6KryMLgqz8",
+     "photo_focus": [
+      0.2,
+      0.4
+     ],
+     "photo_zoom": 1.6,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "Your shot bounces, then flies through a hole in their fence.",
+     "scene": {
+      "view": "side",
+      "net": 380,
+      "fence": [
+       [
+        840,
+        200,
+        700
+       ]
+      ],
+      "figures": [
+       {
+        "x": 150,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M230 440 Q 450 120, 640 700 Q 760 520, 900 430"
+      ],
+      "ball": [
+       880,
+       440
+      ],
+      "alt": "Side view: the ball bounces on the opponents' side and flies out through the side fence"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "You win the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Out through a hole\nafter the bounce: **your point**.",
+     "source": "FIP rules · Rule 15"
+    }
+   ],
+   "caption": "Padel rule: the ball goes through a hole in the fence. 🕳️\n\nIt bounces on their side, then escapes through a broken bit of fence. Whose point?\n\nSend this to the club that still hasn't fixed that fence.\n\nPhoto: Filipp Romanovski / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-24-pm",
+   "slot": "2026-12-24T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.ball-min-weight",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), La pelota: 'su peso estará entre 56,0 y 59,4 gr.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How light can a padel ball be?",
+     "claim": "A padel ball can weigh just 50 g.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "A padel ball can weigh just **50 g**."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Minimum **56 g**,\nmaximum 59.4 g.",
+     "source": "FIP rules · Ball"
+    }
+   ],
+   "caption": "Padel ball rules: how light can it be? ⚖️\n\nA padel ball can weigh just 50 g. Fair or fault?\n\nSend it to the friend who blames the balls after every loss.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelrules",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-25-am",
+   "slot": "2026-12-25T07:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.europe-share-courts",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026): via padelspeak.com 'Europe … 62.5% of the world's courts', 'close to 57,000 in total' (of 91,234); via padeladdict.com 'con más del 60% de las pistas del mundo'. Gegencheck Global Padel Report 2026 (Playtomic/PwC): keine Europa-Quote (58,300 courts weltweit) – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What share of padel courts is in Europe?",
+     "claim": "More than half of all padel courts are in Europe."
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "50%",
+      "56%",
+      "62%"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "62.5%",
+     "text": "of all padel courts are in Europe.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "That is close to:",
+     "big": "57,000",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel courts in Europe: how big is Europe's share? 🇪🇺\n\nGuess first, then swipe.\n\nSend it to the friend who thinks padel is only big in Spain.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-25-pm",
+   "slot": "2026-12-25T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.shot-bounces-own-side",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.l: point lost 'Si un jugador golpea la pelota y esta toca alguna de las mallas metálicas o terreno de su propio campo'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can your shot bounce on your own side first?",
+     "claim": "Your volley hits the floor on your side, then flies over the net. The rally goes on.",
+     "cover": "photo",
+     "photo": "3yF5dHJAG4w",
+     "photo_focus": [
+      0.33,
+      0.47
+     ],
+     "photo_zoom": 2.2,
+     "photo_place": "wide"
+    },
+    {
+     "type": "scene",
+     "text": "Your volley hits the floor on your side, then flies over the net.",
+     "scene": {
+      "view": "side",
+      "net": 600,
+      "figures": [
+       {
+        "x": 300,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M380 470 L 470 700 Q 600 380, 800 560"
+      ],
+      "ball": [
+       800,
+       560
+      ],
+      "alt": "Side view: the volley goes into the player's own floor and then bounces over the net"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "It bounced on your side:\n**you lose the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: your shot bounces on your own side. ⬇️\n\nThe ball hits your floor first, then still flies over the net. Lucky – or lost?\n\nSend this to the partner whose volleys always go into the floor.\n\nPhoto: Pietro Floridia / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-26-am",
+   "slot": "2026-12-26T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.cap-falls-opponent-court",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.a: point lost 'Si un jugador de la pareja, su pala o cualquier objeto que lleve consigo, toca alguna parte de la red, incluidos los postes, o el terreno de la parte del campo contrario' while the ball is in play",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your cap lands on their side?",
+     "claim": "During the rally, your cap flies over the net onto their side. You lose the point."
+    },
+    {
+     "type": "scene",
+     "text": "During the rally, your cap flies over the net onto their side.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 260,
+        "y": 528,
+        "pose": "run"
+       }
+      ],
+      "path": [
+       "M270 340 Q 450 120, 640 690"
+      ],
+      "marks": [
+       [
+        640,
+        690
+       ]
+      ],
+      "alt": "Side view: a running player's cap flies over the net and lands on the opponents' side"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "You lose the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Your cap touched their side:\n**point lost**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: your cap lands on their side. 🧢\n\nMid-rally, your cap flies over the net. Does it matter?\n\nSend it to the partner whose cap never stays on.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-26-pm",
+   "slot": "2026-12-26T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.australiana",
+   "difficulty": "medium",
+   "fact_source": "The Padel School – Serve formation, where to stand (Australian formation: server and partner start on the same side): 'The purpose of this formation is to make sure the player that plays on the left hand side can move to that side.' / 'The only purpose is so that the player can approach the net to the relevant side.'; Padel Addict – Saque a la australiana o saque clásico: 'Mediante este saque cada jugador se ocupará de defender su lado.' / 'cada jugador se especializa en su posición.'",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Australiana",
+     "say": "[ows-trah-LYAH-nah] · “Australian”",
+     "q": "What is the main goal of the australiana?",
+     "claim": "Its main goal is to ace the receiver.",
+     "scene": {
+      "view": "top",
+      "path": [
+       [
+        560,
+        680
+       ],
+       [
+        360,
+        220
+       ]
+      ],
+      "ball": [
+       360,
+       220
+      ],
+      "marks": [
+       [
+        560,
+        680
+       ],
+       [
+        560,
+        420
+       ]
+      ],
+      "alt": "Court from above: server and partner both start on the same half of the court"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to ace the receiver."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal: each player\n**keeps their own side**.",
+     "desc": "Server and partner start on the same half – so the left player can stay left.",
+     "source": "The Padel School · Padel Addict"
+    }
+   ],
+   "caption": "Australiana in padel: why start on the same side? 🦘\n\nIts main goal is to ace the receiver. Fair or fault?\n\nSend it to the left-side player in your group.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padeltactics",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-27-am",
+   "slot": "2026-12-27T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.racket-balance-head-heavy",
+   "difficulty": "easy",
+   "fact_source": "HEAD – How to choose a padel racquet: high balance 'with the balance point that's higher up, towards the head' gives more power; low balance (towards the handle) for beginners/control. Tennis Warehouse – How to choose a padel racket: high balance (head heavy) 'offers a maximum amount of power, but is tougher to manipulate'; low balance 'helps for quick reactions and control'. Markenneutral.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What does a head-heavy racket give you?",
+     "claim": "Head-heavy rackets give you more power.",
+     "cover": "zoom"
+    },
+    {
+     "type": "claim",
+     "text": "Head-heavy rackets give you **more power**."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "More power –\nbut **less control**.",
+     "source": "HEAD · Tennis Warehouse"
+    }
+   ],
+   "caption": "Padel racket balance: what does head-heavy mean? 🏏\n\nHead-heavy rackets give you more power. Fair or fault?\n\nSend it to the friend who picks rackets by colour.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-27-pm",
+   "slot": "2026-12-27T17:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.grab-door-post",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.b (only where outside play is allowed): from 0.92 m up 'el poste vertical medianero entre puertas se considera zona neutral para los cuatro jugadores' – players may touch or hold it",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro grab the post between the doors?",
+     "claim": "Outside play is allowed. He grabs the post between the doors, high up. He loses the point.",
+     "figure": "run",
+     "cover": "photo",
+     "photo": "a4SslXtr1TE",
+     "photo_focus": [
+      0.3,
+      0.45
+     ],
+     "photo_zoom": 1.6,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "Outside play is allowed. He grabs the post between the doors, high up.",
+     "scene": {
+      "view": "top",
+      "path": [
+       [
+        520,
+        250
+       ],
+       [
+        640,
+        350
+       ],
+       [
+        760,
+        380
+       ]
+      ],
+      "ball": [
+       790,
+       300
+      ],
+      "alt": "Court from above: the player runs out through the side door next to the net post"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "He loses the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Above 92 cm the post is\n**neutral – play on**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule at the doors: grabbing the post. 🚪\n\nOutside play is on. Racing out, the pro grabs the post between the doors. Allowed?\n\nSend it to the partner who uses the doors like a racetrack.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  }
+ ]
+}

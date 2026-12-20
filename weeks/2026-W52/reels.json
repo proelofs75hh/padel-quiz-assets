@@ -1,0 +1,243 @@
+{
+ "reels": [
+  {
+   "id": "2026-12-21-reel",
+   "slot": "2026-12-21T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.france-courts",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026): via padeladdict.com 'los franceses alcanzan las 5.000 pistas'; via padelspeak.com France 'crosses the 5,000-court mark'. Gegencheck Global Padel Report 2026 (Playtomic/PwC): France 1,142 new courts in 2025 (most of any country), keine Gesamtzahl – kein Widerspruch",
+   "caption": "Padel in France: how many courts? 🇫🇷\n\nGuess the number before it stops – then send it to the friend who plays padel on every trip to France.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelfrance",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "France has more than 4,000 padel courts.",
+    "verdict": "FAIR",
+    "pill": "About 5,000",
+    "line": "France: about **5,000**\npadel courts.",
+    "number": 5000,
+    "decimals": 0,
+    "marker": 4000,
+    "unit": "padel courts in France",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-22-reel",
+   "slot": "2026-12-22T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.fiberglass-vs-carbon",
+   "fact_source": "HEAD – How to choose a padel racquet: 'Carbon fiber supplies more stiffness during impact, giving extra control' / 'Fiberglass provides additional flexibility and softness'; Tennis Warehouse – How to choose a padel racket: soft rackets 'usually made of fiberglass', hard rackets 'made of carbon' with more control. Markenneutral.",
+   "caption": "Padel racket materials: fiberglass or carbon? 🧪\n\nWatch and make your call – then send it to the friend who only buys 'full carbon'.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "Carbon faces feel softer than fiberglass.",
+    "verdict": "FAULT",
+    "pill": "Carbon is stiffer",
+    "rows": [
+     [
+      "Fiberglass",
+      "soft, more power",
+      true
+     ],
+     [
+      "Carbon",
+      "stiff, more control",
+      true
+     ],
+     [
+      "Carbon softer?",
+      "no",
+      false
+     ]
+    ],
+    "line": "Fiberglass feels **softer**.\nCarbon: stiffer, more control.",
+    "source": "HEAD · Tennis Warehouse"
+   }
+  },
+  {
+   "id": "2026-12-23-reel",
+   "slot": "2026-12-23T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.gdp-per-person-sweden",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): 'el liderato es para Suecia, donde el pádel genera casi 28 euros de PIB por persona, frente a los 22 de España'. Gegencheck Global Padel Report 2026 (Playtomic/PwC): keine Pro-Kopf-Zahl – kein Widerspruch",
+   "caption": "Padel money: Sweden vs Spain. 💶\n\nWatch and make your call – then send it to your Swedish padel friend.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelsweden",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "compare",
+    "label": "Market",
+    "claim": "Per person, padel earns more in Sweden than in Spain.",
+    "verdict": "FAIR",
+    "pill": "Sweden leads",
+    "cols": [
+     "Sweden",
+     "Spain"
+    ],
+    "rows": [
+     [
+      "€ per\nperson",
+      "~28",
+      "22",
+      true
+     ]
+    ],
+    "line": "Sweden: almost **€28** per person.\nSpain: €22.",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-24-reel",
+   "slot": "2026-12-24T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.shoes-herringbone",
+   "fact_source": "Tennis Warehouse – Padel shoes explained: 'Traditionally a herringbone pattern has been the most popular option for padel shoes.' / 'It digs into the soft surface to provide grip'; padelshop.com – Matching outsole types: 'The herringbone sole is the most popular option for padel, especially on outdoor courts with lots of loose sand.' Markenneutral.",
+   "caption": "Padel shoes: what's under the sole? 👟\n\nWatch and make your call – then send it to the friend who plays padel in running shoes.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelshoes",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "Herringbone is the classic sole for padel shoes.",
+    "verdict": "FAIR",
+    "pill": "Classic sole",
+    "rows": [
+     [
+      "Grip on sandy turf",
+      "yes",
+      true
+     ],
+     [
+      "Controlled slides",
+      "yes",
+      true
+     ],
+     [
+      "Running shoes?",
+      "no",
+      false
+     ]
+    ],
+    "line": "Zig-zag **herringbone** sole:\ngrip on sandy turf.",
+    "source": "Tennis Warehouse · Padelshop"
+   }
+  },
+  {
+   "id": "2026-12-25-reel",
+   "slot": "2026-12-25T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.germany-courts",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): 'británicos y alemanes han duplicado su ritmo de crecimiento hasta superar las 2.000 cada uno'; padelspeak.com: Google searches for 'padel' in Germany +120%. Gegencheck Global Padel Report 2026 (Playtomic/PwC): Germany 'hotspot market', keine Zahl – kein Widerspruch",
+   "caption": "Padel in Germany: how many courts? 🇩🇪\n\nGuess the number before it stops – then send it to your German padel crew.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padeldeutschland",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Germany has more than 1,500 padel courts.",
+    "verdict": "FAIR",
+    "pill": "2,000+",
+    "line": "Germany: **more than 2,000**\npadel courts.",
+    "number": 2000,
+    "decimals": 0,
+    "marker": 1500,
+    "unit": "padel courts in Germany",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-26-reel",
+   "slot": "2026-12-26T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.racket-three-shapes",
+   "fact_source": "HEAD – How to choose a padel racquet: diamond 'adds power', round for 'extra control', teardrop 'a mix of power and control'; Tennis Warehouse – How to choose a padel racket: round, teardrop and diamond shapes. Markenneutral.",
+   "caption": "Padel racket shapes: how many are there? 🔷\n\nWatch and make your call – then send it to the friend who's about to buy a new racket.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "Padel rackets come in 3 main shapes.",
+    "verdict": "FAIR",
+    "pill": "3 shapes",
+    "rows": [
+     [
+      "Round",
+      "control",
+      true
+     ],
+     [
+      "Teardrop",
+      "balance",
+      true
+     ],
+     [
+      "Diamond",
+      "power",
+      true
+     ]
+    ],
+    "line": "**Round, teardrop, diamond**:\nfrom control to power.",
+    "source": "HEAD · Tennis Warehouse"
+   }
+  },
+  {
+   "id": "2026-12-27-reel",
+   "slot": "2026-12-27T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.asia-share-new-clubs",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): 'dos de cada cinco clubes nuevos del mundo son asiáticos'; almost a third of new courts in Asia (before: one in ten). Gegencheck Global Padel Report 2026 (Playtomic/PwC): Indonesia ~800 new courts in 2025 – kein Widerspruch",
+   "caption": "Padel in Asia: how many new clubs open there? 🌏\n\nGuess the number before it stops – then send it to the friend who wants to play padel in Bali.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelasia",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Only 1 in 10 new padel clubs opens in Asia.",
+    "verdict": "FAULT",
+    "pill": "2 in 5",
+    "line": "**2 in 5** new clubs\nopen in Asia.",
+    "number": 40,
+    "decimals": 0,
+    "marker": 10,
+    "unit": "% of new padel clubs are in Asia",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  }
+ ]
+}
