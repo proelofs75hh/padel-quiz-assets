@@ -2003,6 +2003,195 @@
    "claim": "Serving, your foot may touch the centre line's extension.",
    "verdict": "FAULT",
    "format": "reel"
+  },
+  {
+   "id": "2026-12-21-am",
+   "date": "2026-12-21",
+   "pillar": "rules",
+   "topic_key": "rule.super-tiebreak-ten-nine",
+   "claim": "Super tie-break, the score is 10–9. The team with 10 wins the match.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-21-pm",
+   "date": "2026-12-21",
+   "pillar": "market",
+   "topic_key": "market.countries-100-courts",
+   "claim": "More than 50 countries have over 100 padel courts.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-22-am",
+   "date": "2026-12-22",
+   "pillar": "gear",
+   "topic_key": "gear.ball-cold-bounce",
+   "claim": "In the cold, padel balls bounce lower.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-22-pm",
+   "date": "2026-12-22",
+   "pillar": "rules",
+   "topic_key": "rule.own-glass-net-their-glass",
+   "claim": "Your ball hits your back glass, the net, then their back glass. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-23-am",
+   "date": "2026-12-23",
+   "pillar": "pros",
+   "topic_key": "pros.star-point-2026",
+   "claim": "Premier Padel 2026, the score is 40–40. One golden point decides the game.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-23-pm",
+   "date": "2026-12-23",
+   "pillar": "lingo",
+   "topic_key": "lingo.saque",
+   "claim": "Its main goal is to hit an ace.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-24-am",
+   "date": "2026-12-24",
+   "pillar": "rules",
+   "topic_key": "rule.ball-through-fence-hole",
+   "claim": "Your shot bounces, then flies through a hole in their fence. You win the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-24-pm",
+   "date": "2026-12-24",
+   "pillar": "gear",
+   "topic_key": "gear.ball-min-weight",
+   "claim": "A padel ball can weigh just 50 g.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-25-am",
+   "date": "2026-12-25",
+   "pillar": "market",
+   "topic_key": "market.europe-share-courts",
+   "claim": "More than half of all padel courts are in Europe.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-25-pm",
+   "date": "2026-12-25",
+   "pillar": "rules",
+   "topic_key": "rule.shot-bounces-own-side",
+   "claim": "Your volley hits the floor on your side, then flies over the net. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-26-am",
+   "date": "2026-12-26",
+   "pillar": "rules",
+   "topic_key": "rule.cap-falls-opponent-court",
+   "claim": "During the rally, your cap flies over the net onto their side. You lose the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-26-pm",
+   "date": "2026-12-26",
+   "pillar": "lingo",
+   "topic_key": "lingo.australiana",
+   "claim": "Its main goal is to ace the receiver.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-27-am",
+   "date": "2026-12-27",
+   "pillar": "gear",
+   "topic_key": "gear.racket-balance-head-heavy",
+   "claim": "Head-heavy rackets give you more power.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-27-pm",
+   "date": "2026-12-27",
+   "pillar": "pros",
+   "topic_key": "pros.grab-door-post",
+   "claim": "Outside play is allowed. He grabs the post between the doors, high up. He loses the point.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-21-reel",
+   "date": "2026-12-21",
+   "pillar": "market",
+   "topic_key": "market.france-courts",
+   "claim": "France has more than 4,000 padel courts.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-22-reel",
+   "date": "2026-12-22",
+   "pillar": "gear",
+   "topic_key": "gear.fiberglass-vs-carbon",
+   "claim": "Carbon faces feel softer than fiberglass.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-23-reel",
+   "date": "2026-12-23",
+   "pillar": "market",
+   "topic_key": "market.gdp-per-person-sweden",
+   "claim": "Per person, padel earns more in Sweden than in Spain.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-24-reel",
+   "date": "2026-12-24",
+   "pillar": "gear",
+   "topic_key": "gear.shoes-herringbone",
+   "claim": "Herringbone is the classic sole for padel shoes.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-25-reel",
+   "date": "2026-12-25",
+   "pillar": "market",
+   "topic_key": "market.germany-courts",
+   "claim": "Germany has more than 1,500 padel courts.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-26-reel",
+   "date": "2026-12-26",
+   "pillar": "gear",
+   "topic_key": "gear.racket-three-shapes",
+   "claim": "Padel rackets come in 3 main shapes.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-27-reel",
+   "date": "2026-12-27",
+   "pillar": "market",
+   "topic_key": "market.asia-share-new-clubs",
+   "claim": "Only 1 in 10 new padel clubs opens in Asia.",
+   "verdict": "FAULT",
+   "format": "reel"
   }
  ]
 }
