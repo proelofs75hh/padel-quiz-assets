@@ -2192,6 +2192,195 @@
    "claim": "Only 1 in 10 new padel clubs opens in Asia.",
    "verdict": "FAULT",
    "format": "reel"
+  },
+  {
+   "id": "2026-12-28-am",
+   "date": "2026-12-28",
+   "pillar": "rules",
+   "topic_key": "rule.receiver-swings-then-not-ready",
+   "claim": "The serve lands in. You swing, miss, then say “not ready”. You lose the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-28-pm",
+   "date": "2026-12-28",
+   "pillar": "market",
+   "topic_key": "market.spain-spending",
+   "claim": "More than €1 billion a year is spent on padel in Spain.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-29-am",
+   "date": "2026-12-29",
+   "pillar": "gear",
+   "topic_key": "gear.glass-thickness",
+   "claim": "Padel glass can be just 6 mm thick.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-29-pm",
+   "date": "2026-12-29",
+   "pillar": "rules",
+   "topic_key": "rule.opponent-shot-hits-partner",
+   "claim": "Their shot hits your partner before it bounces. You lose the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-30-am",
+   "date": "2026-12-30",
+   "pillar": "rules",
+   "topic_key": "rule.receiving-order-wrong-mid-game",
+   "claim": "Mid-game, you notice you swapped receiving sides. You switch back right away.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-30-pm",
+   "date": "2026-12-30",
+   "pillar": "lingo",
+   "topic_key": "lingo.resto",
+   "claim": "Its main goal is to hit a winner.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-31-am",
+   "date": "2026-12-31",
+   "pillar": "pros",
+   "topic_key": "pros.2026-finals-winners",
+   "claim": "Barcelona, December 2026: the final goes to a third-set tie-break. Coello & Tapia win the title.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-31-pm",
+   "date": "2026-12-31",
+   "pillar": "gear",
+   "topic_key": "gear.round-racket-sweet-spot",
+   "claim": "Round rackets have the biggest sweet spot.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-01-am",
+   "date": "2027-01-01",
+   "pillar": "rules",
+   "topic_key": "rule.set-six-five",
+   "claim": "The score is 6–5 in games. The set goes on.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-01-pm",
+   "date": "2027-01-01",
+   "pillar": "market",
+   "topic_key": "market.pro-events-spending-share",
+   "claim": "Pro tournaments get more than 10% of all padel spending.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-02-am",
+   "date": "2027-01-02",
+   "pillar": "gear",
+   "topic_key": "gear.outside-zone-width",
+   "claim": "For outside play, 1 m next to the door is enough.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-02-pm",
+   "date": "2027-01-02",
+   "pillar": "rules",
+   "topic_key": "rule.wrist-cord-snaps",
+   "claim": "Mid-rally, your wrist cord snaps. The racket stays in your hand. The rally goes on.",
+   "verdict": "FAULT",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-03-am",
+   "date": "2027-01-03",
+   "pillar": "lingo",
+   "topic_key": "lingo.bloqueo",
+   "claim": "Its main goal is to defend at the net.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2027-01-03-pm",
+   "date": "2027-01-03",
+   "pillar": "pros",
+   "topic_key": "pros.racket-net-ball-in-play",
+   "claim": "His volley bounces once on their side. Then his racket hits the net. He loses the point.",
+   "verdict": "FAIR",
+   "format": "carousel"
+  },
+  {
+   "id": "2026-12-28-reel",
+   "date": "2026-12-28",
+   "pillar": "market",
+   "topic_key": "market.germany-search-growth",
+   "claim": "Padel searches in Germany grew by less than 50%.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-29-reel",
+   "date": "2026-12-29",
+   "pillar": "gear",
+   "topic_key": "gear.court-vs-pickleball",
+   "claim": "A pickleball court is bigger than a padel court.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-30-reel",
+   "date": "2026-12-30",
+   "pillar": "rules",
+   "topic_key": "rule.match-best-of-three",
+   "claim": "You must win 3 sets to win a padel match.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2026-12-31-reel",
+   "date": "2026-12-31",
+   "pillar": "market",
+   "topic_key": "market.chile-club-closures",
+   "claim": "In 2024, more than 50 padel clubs closed in Chile.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2027-01-01-reel",
+   "date": "2027-01-01",
+   "pillar": "gear",
+   "topic_key": "gear.ball-tube-pressure",
+   "claim": "Padel balls lose pressure once the tube is open.",
+   "verdict": "FAIR",
+   "format": "reel"
+  },
+  {
+   "id": "2027-01-02-reel",
+   "date": "2027-01-02",
+   "pillar": "market",
+   "topic_key": "market.rackets-share-of-gear",
+   "claim": "Rackets make up less than half of padel gear sales.",
+   "verdict": "FAULT",
+   "format": "reel"
+  },
+  {
+   "id": "2027-01-03-reel",
+   "date": "2027-01-03",
+   "pillar": "rules",
+   "topic_key": "rule.serve-one-foot-in-air",
+   "claim": "You are allowed to serve with one foot in the air.",
+   "verdict": "FAIR",
+   "format": "reel"
   }
  ]
 }
