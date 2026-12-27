@@ -1,0 +1,221 @@
+{
+ "reels": [
+  {
+   "id": "2026-12-28-reel",
+   "slot": "2026-12-28T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.germany-search-growth",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padelspeak.com): Google searches for 'padel' Germany +120 %, Great Britain +90 %, France +20 %. Gegencheck Global Padel Report 2026 (Playtomic/PwC): Germany 'hotspot market', keine Suchzahl – kein Widerspruch",
+   "caption": "Padel in Germany: how fast is the hype growing? 🇩🇪\n\nGuess the number before it stops – then send it to your German padel crew.\n\nSource: FIP World Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padeldeutschland",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Padel searches in Germany grew by less than 50%.",
+    "verdict": "FAULT",
+    "pill": "+120 %",
+    "line": "Google searches for padel:\n**+120 %** in Germany.",
+    "number": 120,
+    "decimals": 0,
+    "marker": 50,
+    "unit": "% more padel searches in Germany",
+    "marker_label": "claim",
+    "source": "FIP World Padel Report 26"
+   }
+  },
+  {
+   "id": "2026-12-29-reel",
+   "slot": "2026-12-29T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.court-vs-pickleball",
+   "fact_source": "FIP Rules of Padel (rev. 01.01.2026): court 10 × 20 m; USA Pickleball – Layout of the court: 'measures 20×44 feet' (6.10 × 13.41 m = 81.8 m²)",
+   "caption": "Padel vs pickleball: whose court is bigger? 📏\n\nWatch and make your call – then send it to the friend who keeps saying pickleball is the same thing.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "pickleball",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "compare",
+    "label": "Gear",
+    "claim": "A pickleball court is bigger than a padel court.",
+    "verdict": "FAULT",
+    "pill": "Less than half",
+    "cols": [
+     "Padel",
+     "Pickleball"
+    ],
+    "rows": [
+     [
+      "Length\nm",
+      "20",
+      "13.4",
+      false
+     ],
+     [
+      "Width\nm",
+      "10",
+      "6.1",
+      false
+     ],
+     [
+      "Area\nm²",
+      "200",
+      "82",
+      false
+     ]
+    ],
+    "line": "Pickleball: **82 m²**.\nPadel: 200 m².",
+    "source": "FIP rules · USA Pickleball"
+   }
+  },
+  {
+   "id": "2026-12-30-reel",
+   "slot": "2026-12-30T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.match-best-of-three",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 1: the match is played best of three sets (two sets win)",
+   "caption": "Padel match rules: how many sets do you need? 🏁\n\nWatch and make your call – then send it to the friend who always wants 'one more set'.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "You must win 3 sets to win a padel match.",
+    "verdict": "FAULT",
+    "pill": "2 sets",
+    "line": "Best of 3:\n**2 sets** win the match.",
+    "source": "FIP rules · Rule 1"
+   }
+  },
+  {
+   "id": "2026-12-31-reel",
+   "slot": "2026-12-31T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.chile-club-closures",
+   "fact_source": "Global Padel Report 2026 (Playtomic/Strategy& PwC; via padeladdict.com): '80 clubes cerrados en 2024 y una caída del 27 % en reservas mensuales'; padel1969.com: 'Over 80 clubs closed' in Chile in 2024. Gegencheck FIP World Padel Report 2026: keine Zahl – kein Widerspruch",
+   "caption": "Padel in Chile: what happens after a boom? 🇨🇱\n\nGuess the number before it stops – then send it to the friend who wants to open a padel club.\n\nSource: Global Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelbusiness",
+    "padelworld"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "In 2024, more than 50 padel clubs closed in Chile.",
+    "verdict": "FAIR",
+    "pill": "80+",
+    "line": "Chile: **over 80** clubs\nclosed in 2024.",
+    "number": 80,
+    "decimals": 0,
+    "marker": 50,
+    "unit": "padel clubs closed in Chile in 2024",
+    "marker_label": "claim",
+    "source": "Global Padel Report 2026"
+   }
+  },
+  {
+   "id": "2027-01-01-reel",
+   "slot": "2027-01-01T20:00:00",
+   "pillar": "gear",
+   "topic_key": "gear.ball-tube-pressure",
+   "fact_source": "PadelPoint – Why padel balls lose pressure: cans 'match the inner pressure of the ball with that of the can'; 'After opening, the ball's internal pressure starts to equalize with the environment'. Padelbrowser – How long do padel balls last: 'the ball loses pressure every hour afterwards'; a can is playable for roughly four to six hours of court time. Markenneutral.",
+   "caption": "Padel balls: what happens when you open the tube? 🥫\n\nWatch and make your call – then send it to the friend who plays with last month's balls.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padeltips",
+    "padelquiz"
+   ],
+   "spec": {
+    "format": "checklist",
+    "label": "Gear",
+    "claim": "Padel balls lose pressure once the tube is open.",
+    "verdict": "FAIR",
+    "pill": "Slowly flat",
+    "rows": [
+     [
+      "Sealed tube",
+      "keeps pressure",
+      true
+     ],
+     [
+      "Open tube",
+      "air escapes",
+      true
+     ],
+     [
+      "Playable",
+      "about 4–6 h",
+      true
+     ]
+    ],
+    "line": "Tube open:\nthe ball **slowly goes flat**.",
+    "source": "PadelPoint · Padelbrowser"
+   }
+  },
+  {
+   "id": "2027-01-02-reel",
+   "slot": "2027-01-02T20:00:00",
+   "pillar": "market",
+   "topic_key": "market.rackets-share-of-gear",
+   "fact_source": "Global Padel Report 2026 (Playtomic/Strategy& PwC; via padeladdict.com): 'las palas acaparando dos tercios del negocio total' of equipment; padel1969.com: rackets 'around two thirds of equipment value' (~67 %). Gegencheck FIP World Padel Report 2026: keine Aufteilung – kein Widerspruch",
+   "caption": "Padel gear money: what do players really buy? 🏓\n\nGuess the number before it stops – then send it to the friend with five rackets in the bag.\n\nSource: Global Padel Report 2026\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelgear",
+    "padelracket"
+   ],
+   "spec": {
+    "format": "guess_number",
+    "label": "Market",
+    "claim": "Rackets make up less than half of padel gear sales.",
+    "verdict": "FAULT",
+    "pill": "2 in 3",
+    "line": "Rackets: about **2 in 3** €\nof all gear sales.",
+    "number": 67,
+    "decimals": 0,
+    "marker": 50,
+    "unit": "% of padel gear sales are rackets",
+    "marker_label": "claim",
+    "source": "Global Padel Report 2026"
+   }
+  },
+  {
+   "id": "2027-01-03-reel",
+   "slot": "2027-01-03T20:00:00",
+   "pillar": "rules",
+   "topic_key": "rule.serve-one-foot-in-air",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 6.4: when striking, 'the player must have at least one foot in contact with the ground'",
+   "caption": "Padel serve rule: one foot in the air. 🦶\n\nWatch and make your call – then send it to the friend with the fanciest serve in the club.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ],
+   "spec": {
+    "format": "three_second_call",
+    "label": "Rules",
+    "claim": "You are allowed to serve with one foot in the air.",
+    "verdict": "FAIR",
+    "pill": "One foot down",
+    "line": "At least **one foot**\non the ground.",
+    "source": "FIP rules · Rule 6"
+   }
+  }
+ ]
+}

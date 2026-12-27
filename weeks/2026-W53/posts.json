@@ -1,0 +1,727 @@
+{
+ "week": "2026-W53",
+ "note": "Built by the Sunday run 27 Dec 2026 – 3 posts a day (14 carousels + 7 reels)",
+ "timezone": "Europe/Berlin",
+ "posts": [
+  {
+   "id": "2026-12-28-am",
+   "slot": "2026-12-28T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.receiver-swings-then-not-ready",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 6.11: 'It will not be possible to allege a \"not ready\" call if an attempt has been made to return the serve.' (point to the server – the return was missed)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can you say “not ready” after you swing?",
+     "claim": "The serve lands in. You swing, miss, then say “not ready”. You lose the point."
+    },
+    {
+     "type": "scene",
+     "text": "The serve lands in. You swing, miss, then say “not ready”.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 120,
+        "y": 528,
+        "pose": "swing"
+       },
+       {
+        "x": 760,
+        "y": 528,
+        "pose": "forehand",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M190 520 Q 400 330, 640 700 Q 700 560, 880 520"
+      ],
+      "ball": [
+       880,
+       520
+      ],
+      "alt": "Side view: the serve bounces in the box and passes the receiver's swing"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "You lose the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "You tried to return it:\n**no “not ready” call**.",
+     "source": "FIP rules · Rule 6"
+    }
+   ],
+   "caption": "Padel serve rule: the late “not ready” call. ⏱️\n\nYou swing, you miss – then you say you weren't ready. Does that save you?\n\nSend this to the friend who is never ready – right after missing.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-28-pm",
+   "slot": "2026-12-28T17:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.spain-spending",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): Spain is the largest market, 'casi uno de cada seis euros', 'más de 1.100 millones de euros de gasto y más de 15.500 empleos'. Gegencheck Global Padel Report 2026 (Playtomic/PwC; via interempresas.net, padeladdict.com): Spain has the most courts, growth ~2 %, keine Ausgabenzahl – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How much does Spain spend on padel a year?",
+     "claim": "More than €1 billion a year is spent on padel in Spain.",
+     "cover": "digits",
+     "digits": "€?.? bn"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "€0.8 bn",
+      "€1.1 bn",
+      "€1.2 bn"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "€1.1 bn",
+     "text": "is spent on padel in Spain every year.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "pre": "Spain's share of all padel spending:",
+     "big": "1 in 6 €",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel in Spain: how much money goes into the game? 🇪🇸\n\nGuess first, then swipe.\n\nSend it to the friend who plans every holiday around padel courts.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-29-am",
+   "slot": "2026-12-29T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.glass-thickness",
+   "difficulty": "medium",
+   "fact_source": "PadelPoint – Regulations and materials of an official padel court: 'Walls must be made of tempered glass at least 10 or 12 mm thick' (FIP and national federations); LTA Padel – Court construction guidance note 2025: 'the thickness can either be 10mm (for indoor courts) or 12mm toughened glass (for outdoor courts)'. FIP Rules: glass per FIP court homologation annex.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How thick is the glass on a padel court?",
+     "claim": "Padel glass can be just 6 mm thick.",
+     "cover": "photo",
+     "photo": "Ku_sKE4hMcE",
+     "photo_focus": [
+      0.12,
+      0.45
+     ],
+     "photo_zoom": 1.5,
+     "photo_place": "right"
+    },
+    {
+     "type": "claim",
+     "text": "Padel glass can be just **6 mm** thick."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Toughened glass:\n**10 or 12 mm**.",
+     "source": "LTA Padel · PadelPoint"
+    }
+   ],
+   "caption": "Padel court glass: how thick is it really? 🪟\n\nPadel glass can be just 6 mm thick. Fair or fault?\n\nSend it to the partner who smashes the back glass like it owes them money.\n\nPhoto: Bruno Vaccaro Vercellino / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelgear",
+    "padelcourt",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-29-pm",
+   "slot": "2026-12-29T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.opponent-shot-hits-partner",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.k: point lost 'If the ball hits any part of the players or their equipment apart from the racket after being hit by the opposing team.'",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if their shot hits your partner?",
+     "claim": "Their shot hits your partner before it bounces. You lose the point.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 150,
+        "y": 528,
+        "pose": "forehand"
+       },
+       {
+        "x": 640,
+        "y": 528,
+        "pose": "shrug",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M230 450 Q 420 330, 625 440"
+      ],
+      "ball": [
+       625,
+       440
+      ],
+      "alt": "Side view: the opponent's volley flies over the net straight into the partner's body"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Their shot hits your partner before it bounces.",
+     "text": "You lose the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Body hit before the bounce:\n**their point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: the ball hits your partner. 🎯\n\nTheir volley flies straight into your partner. Whose point?\n\nSend this to the partner who always stands in the way.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-30-am",
+   "slot": "2026-12-30T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.receiving-order-wrong-mid-game",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 8.4: if 'the receiving order is altered by the receiving players, they will have to continue in this manner' until the end of the game (or tie-break); in the next games they go back to the order chosen at the start of the set",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if you swap receiving sides by mistake?",
+     "claim": "Mid-game, you notice you swapped receiving sides. You switch back right away.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "context": "Mid-game, you notice you swapped receiving sides.",
+     "text": "You switch back right away."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Keep it **until the game ends**,\nthen switch back.",
+     "source": "FIP rules · Rule 8"
+    }
+   ],
+   "caption": "Padel return rule: you swapped sides by mistake. 🔄\n\nHalfway through the game you notice you're returning from the wrong side. Fix it now?\n\nSend it to the doubles partner who always forgets the side.\n\nWhat's your call – and why?\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2026-12-30-pm",
+   "slot": "2026-12-30T17:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.resto",
+   "difficulty": "medium",
+   "fact_source": "The Padel School – The perfect padel return: 'The main objective of the return is to keep you in the point.' / 'the first objective of your return is simply to get it in.'; Padelbrowser – How to return serve in padel: 'The whole point of the return is to take the net from the serving team.' (both: not a winner)",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Resto",
+     "say": "[RES-toh] · “return”",
+     "q": "What is the main goal of a resto?",
+     "claim": "Its main goal is to hit a winner.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 760,
+        "y": 528,
+        "pose": "forehand",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M120 500 Q 330 330, 600 700 Q 650 560, 700 500"
+      ],
+      "ball": [
+       700,
+       500
+      ],
+      "alt": "Side view: a serve bounces in the box, the receiver gets ready to return it"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to hit a winner."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "Main goal:\n**stay in the point**.",
+     "desc": "Get the return in – then work your way to the net.",
+     "source": "The Padel School · Padelbrowser"
+    }
+   ],
+   "caption": "Resto in padel: what is the return really for? 🎾\n\nIts main goal is to hit a winner. Fair or fault?\n\nSend it to the friend who tries to kill every return.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padeltactics",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2026-12-31-am",
+   "slot": "2026-12-31T07:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.2026-finals-winners",
+   "difficulty": "medium",
+   "fact_source": "Premier Padel Finals 2026, Palau Sant Jordi Barcelona, final 13.12.2026: Lebrón/Augsburger bt Coello/Tapia 7-5, 6-7, 7-6 (visu.network 'Lebrón and Augsburger beat world number ones'; democrata.es 'all the champions and results'). Coello/Tapia finish 2026 as FIP ranking leaders. Stand 27.12.2026 – Ergebnis steht fest.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Who won the 2026 Premier Padel Finals?",
+     "claim": "Barcelona, December 2026: the final goes to a third-set tie-break. Coello & Tapia win the title.",
+     "figure": "smash",
+     "cover": "photo",
+     "photo": "wLAtpQ53Pfw",
+     "photo_focus": [
+      0.5,
+      0.3
+     ],
+     "photo_zoom": 1.6,
+     "photo_place": "left"
+    },
+    {
+     "type": "scene",
+     "text": "Barcelona final. It goes to a tie-break in set three.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 250,
+        "y": 528,
+        "pose": "smash"
+       },
+       {
+        "x": 680,
+        "y": 528,
+        "pose": "reach",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M300 330 Q 420 360, 640 700"
+      ],
+      "ball": [
+       300,
+       330
+      ],
+      "alt": "Side view: a smash during a tight final"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Coello & Tapia win the title."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "**Lebrón & Augsburger** won\n7–5, 6–7, 7–6.",
+     "source": "Premier Padel Finals · 13 Dec 2026"
+    }
+   ],
+   "caption": "Premier Padel Finals 2026: who took the last title of the year? 🏆\n\nBarcelona, a third-set tie-break, the world No. 1s on court. Who lifted the trophy?\n\nSend it to the friend who only watches the highlights.\n\nPhoto: Sergio Contreras / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "premierpadel",
+    "padelquiz",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2026-12-31-pm",
+   "slot": "2026-12-31T17:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.round-racket-sweet-spot",
+   "difficulty": "easy",
+   "fact_source": "HEAD – How to choose a padel racquet: round 'The sweetspot is larger than on diamond and teardrop-shaped racquets and is also in the center'; diamond 'the sweetspot is smaller and is nearer the tip'. Tennis Warehouse – How to choose a padel racket: round 'large sweetspot in the centre', diamond 'limited sweetspot closer to the top'. Markenneutral.",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Which racket shape has the biggest sweet spot?",
+     "claim": "Round rackets have the biggest sweet spot.",
+     "cover": "zoom"
+    },
+    {
+     "type": "claim",
+     "text": "**Round** rackets have the biggest sweet spot."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Round: **large and centred**.\nDiamond: small, near the top.",
+     "source": "HEAD · Tennis Warehouse"
+    }
+   ],
+   "caption": "Padel racket shapes: where is the biggest sweet spot? 🎯\n\nRound rackets have the biggest sweet spot. Fair or fault?\n\nSend it to the friend who keeps hitting the frame.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelracket",
+    "padelgear",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2027-01-01-am",
+   "slot": "2027-01-01T07:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.set-six-five",
+   "difficulty": "easy",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 1: a set goes to the first pair with six games and a two-game lead; at 5-5 play continues to 7-5, at 6-6 a tie-break is played",
+   "slides": [
+    {
+     "type": "q",
+     "q": "When is a padel set over?",
+     "claim": "The score is 6–5 in games. The set goes on."
+    },
+    {
+     "type": "scene",
+     "text": "You lead 6–5 in games.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 200,
+        "y": 528,
+        "pose": "point"
+       },
+       {
+        "x": 700,
+        "y": 528,
+        "pose": "shrug",
+        "mirror": true
+       }
+      ],
+      "alt": "Side view: two players on either side of the net after a game"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "The set goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "6–5 plays on: win **7–5**,\nor tie-break at 6–6.",
+     "source": "FIP rules · Rule 1"
+    }
+   ],
+   "caption": "Padel scoring: is 6–5 enough to win the set? 🧮\n\nYou lead 6–5 in games. Handshake time?\n\nSend this to the group that always argues about the score.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2027-01-01-pm",
+   "slot": "2027-01-01T17:30:00",
+   "pillar": "market",
+   "series": "number",
+   "topic_key": "market.pro-events-spending-share",
+   "difficulty": "medium",
+   "fact_source": "FIP World Padel Report 2026 (14.10.2026; via padeladdict.com): professional tournament organisation 'apenas supone el 1,4% del gasto total'; 'Dos de cada tres euros proceden del alquiler' (total spending €6,840 m, padelfip.com). Gegencheck Global Padel Report 2026 (Playtomic/PwC; via padeladdict.com): court bookings '68 % de los ingresos' of clubs – kein Widerspruch",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How much padel money goes to pro events?",
+     "claim": "Pro tournaments get more than 10% of all padel spending.",
+     "cover": "photo",
+     "photo": "sI-p_NLBNr0",
+     "photo_focus": [
+      0.45,
+      0.55
+     ],
+     "photo_zoom": 1.4,
+     "photo_place": "wide"
+    },
+    {
+     "type": "guess",
+     "bars": [
+      "1.4%",
+      "1.8%",
+      "2.1%"
+     ]
+    },
+    {
+     "type": "reveal",
+     "big": "1.4%",
+     "text": "of all padel spending goes to pro tournaments.",
+     "source": "FIP World Padel Report 2026"
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "pre": "Most of the money goes to court rental:",
+     "big": "2 in 3 €",
+     "source": "FIP World Padel Report 2026"
+    }
+   ],
+   "caption": "Padel money: how much goes to the pro tour? 💶\n\nGuess first, then swipe.\n\nSend it to the friend who thinks padel is all about the pros.\n\nPhoto: Todd Trapani / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelquiz",
+    "padelworld",
+    "padellife"
+   ]
+  },
+  {
+   "id": "2027-01-02-am",
+   "slot": "2027-01-02T07:30:00",
+   "pillar": "gear",
+   "series": "gear",
+   "topic_key": "gear.outside-zone-width",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Court – Safety area / outside play: the zone outside each side access must be at least 3 m wide (4 m recommended) and 4 m long, with a minimum height of 3 m",
+   "slides": [
+    {
+     "type": "q",
+     "q": "How much space does outside play need?",
+     "claim": "For outside play, 1 m next to the door is enough.",
+     "cover": "versus"
+    },
+    {
+     "type": "claim",
+     "text": "For outside play, **1 m** next to the door is enough."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "At least **3 m** wide\n(4 m recommended), 4 m long.",
+     "source": "FIP rules · Court"
+    }
+   ],
+   "caption": "Padel court rules: how much room do you need to play outside? 🚪\n\nFor outside play, 1 m next to the door is enough. Fair or fault?\n\nSend it to the club owner who wants to allow outside play.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelcourt",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2027-01-02-pm",
+   "slot": "2027-01-02T17:30:00",
+   "pillar": "rules",
+   "series": "settle",
+   "topic_key": "rule.wrist-cord-snaps",
+   "difficulty": "medium",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.r: 'In the event that one of the players breaks their safety cord or drops their racket,' the pair immediately loses the point; Rule 1.9: cord mandatory, non-elastic, max 35 cm",
+   "slides": [
+    {
+     "type": "q",
+     "q": "What if your wrist cord snaps?",
+     "claim": "Mid-rally, your wrist cord snaps. The racket stays in your hand. The rally goes on.",
+     "cover": "scene",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 250,
+        "y": 528,
+        "pose": "forehand"
+       }
+      ],
+      "path": [
+       "M320 470 Q 500 330, 700 650"
+      ],
+      "ball": [
+       700,
+       650
+      ],
+      "alt": "Side view: a player hits a forehand during the rally"
+     }
+    },
+    {
+     "type": "claim",
+     "context": "Mid-rally, your wrist cord snaps. The racket stays in your hand.",
+     "text": "The rally goes on."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAULT",
+     "line": "A broken cord:\n**you lose the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel rule: the wrist cord snaps mid-rally. 🪢\n\nThe racket is still in your hand. Keep playing?\n\nSend this to the friend whose cord looks ten years old.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  },
+  {
+   "id": "2027-01-03-am",
+   "slot": "2027-01-03T07:30:00",
+   "pillar": "lingo",
+   "series": "lingo",
+   "topic_key": "lingo.bloqueo",
+   "difficulty": "easy",
+   "fact_source": "The Padel School – Block volleys: 'there are also situations where you need to defend' / 'you are defending at the net, so keep the shot relatively low risk'; LTA Padel – Volley tips: block volley 'a more defensive shot, aimed at blocking the ball back to your opponents'",
+   "slides": [
+    {
+     "type": "q",
+     "term": "Bloqueo",
+     "say": "[bloh-KEH-oh] · “block”",
+     "q": "What is the main goal of a bloqueo?",
+     "claim": "Its main goal is to defend at the net.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 580,
+        "y": 528,
+        "pose": "reach",
+        "mirror": true
+       }
+      ],
+      "path": [
+       "M120 360 L 540 470"
+      ],
+      "ball": [
+       540,
+       470
+      ],
+      "alt": "Side view: a hard drive flies at the player standing at the net"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "Its main goal is to defend at the net."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Main goal:\n**defend at the net**.",
+     "desc": "Short block: use their pace and send the ball back low.",
+     "source": "The Padel School · LTA Padel"
+    }
+   ],
+   "caption": "Bloqueo in padel: what is the block for? 🧱\n\nIts main goal is to defend at the net. Fair or fault?\n\nSend it to the net player who swings at everything.\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padeltips",
+    "padeltactics",
+    "padelquiz"
+   ]
+  },
+  {
+   "id": "2027-01-03-pm",
+   "slot": "2027-01-03T17:30:00",
+   "pillar": "pros",
+   "series": "pros",
+   "topic_key": "pros.racket-net-ball-in-play",
+   "difficulty": "tricky",
+   "fact_source": "FIP Rules of Padel / Reglas del Pádel (rev. 01.01.2026, padelfip.com), Rule 13.a: point lost if 'Either of the players, their rackets or anything worn or carried touches the net, net posts, the tension cable' while the ball is in play (after one bounce the ball is still in play – cf. Rule 13.c second bounce)",
+   "slides": [
+    {
+     "type": "q",
+     "q": "Can a pro touch the net after a winner?",
+     "claim": "His volley bounces once on their side. Then his racket hits the net. He loses the point.",
+     "cover": "photo",
+     "photo": "zTwzxr4BbTA",
+     "photo_focus": [
+      0.85,
+      0.5
+     ],
+     "photo_zoom": 1.5,
+     "photo_place": "right"
+    },
+    {
+     "type": "scene",
+     "text": "His volley bounces once on their side. Then his racket hits the net.",
+     "scene": {
+      "view": "side",
+      "net": 452,
+      "figures": [
+       {
+        "x": 380,
+        "y": 528,
+        "pose": "reach"
+       }
+      ],
+      "path": [
+       "M430 450 Q 520 420, 640 700 Q 720 560, 820 520"
+      ],
+      "ball": [
+       820,
+       520
+      ],
+      "alt": "Side view: the volley bounces once on the far side while the player stands right at the net"
+     }
+    },
+    {
+     "type": "claim",
+     "text": "He loses the point."
+    },
+    {
+     "type": "verdict",
+     "verdict": "FAIR",
+     "line": "Ball still in play:\n**net touch loses the point**.",
+     "source": "FIP rules · Rule 13"
+    }
+   ],
+   "caption": "Padel net rule: touching the net after a winner. 🕸️\n\nThe volley has bounced once. Then the racket brushes the net. Too late to matter?\n\nSend it to the partner who celebrates too early.\n\nPhoto: Manuel Pappacena / Unsplash\nFollow @fairorfault – your daily padel quiz.",
+   "hashtags": [
+    "padel",
+    "padelrules",
+    "padelquiz",
+    "padeltips"
+   ]
+  }
+ ]
+}
